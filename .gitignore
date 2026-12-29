@@ -1,0 +1,16 @@
+# Never commit multi-GB 17Lands raw draft/game replay files (keep in Google Drive)
+*draft_data_public*.csv
+*game_data_public*.csv
+*.csv.gz
+raw_data/
+
+# Local Scryfall bulk cache (re-fetched by engine/ingest_set.py)
+.cache/
+scryfall_bulk/
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
