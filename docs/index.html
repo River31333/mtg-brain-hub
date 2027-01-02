@@ -161,6 +161,25 @@
       object-fit: cover;
       display: block;
     }
+    .grade-overlay {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      padding: 2px 7px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      background: rgba(11, 14, 20, 0.88);
+      backdrop-filter: blur(4px);
+      border: 1.5px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    }
+    .grade-a { color: #34d399; border-color: rgba(52, 211, 153, 0.65); }
+    .grade-b { color: #60a5fa; border-color: rgba(96, 165, 250, 0.65); }
+    .grade-c { color: #fbbf24; border-color: rgba(251, 191, 36, 0.65); }
+    .grade-d { color: #fb923c; border-color: rgba(251, 146, 60, 0.65); }
+    .grade-f { color: #f87171; border-color: rgba(248, 113, 113, 0.65); }
     .card-tile-foot {
       padding: 6px 8px;
       display: flex;
@@ -448,6 +467,7 @@
       <input class="search-input" id="searchInput" type="search" placeholder="Search name, text, type, otag..." />
       <select class="sort-select" id="sortSelect" aria-label="Sort Cards">
         <option value="cn"># Set</option>
+        <option value="grade_desc">Grade</option>
         <option value="gih_desc">GIH WR</option>
         <option value="alsa_asc">ALSA</option>
         <option value="cmc_asc">MV</option>
@@ -790,9 +810,34 @@
       renderCards();
     }
 
+    const GRADE_ORDER = ["A+", "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "D+", "D", "D-", "F"];
+    function primaryGradeText(c) {
+      return c.grades?.my_grade || c.grades?.lr_grade || "";
+    }
+    function shortGrade(g) {
+      if (!g) return "";
+      const m = g.match(/\b(A\+|A-|A|B\+|B-|B|C\+|C-|C|D\+|D-|D|F)\b/);
+      return m ? m[1] : g.slice(0, 4);
+    }
+    function gradeRank(c) {
+      const sg = shortGrade(primaryGradeText(c));
+      const idx = GRADE_ORDER.indexOf(sg);
+      return idx === -1 ? 99 : idx;
+    }
+    function gradeClass(g) {
+      const sg = shortGrade(g);
+      if (sg.startsWith("A")) return "grade-a";
+      if (sg.startsWith("B")) return "grade-b";
+      if (sg.startsWith("C")) return "grade-c";
+      if (sg.startsWith("D")) return "grade-d";
+      if (sg.startsWith("F")) return "grade-f";
+      return "";
+    }
+
     function sortFiltered() {
       const s = state.sort;
       state.filtered.sort((a, b) => {
+        if (s === "grade_desc") return (gradeRank(a) - gradeRank(b)) || ((b.telemetry?.gih_wr ?? -1) - (a.telemetry?.gih_wr ?? -1));
         if (s === "gih_desc") return (b.telemetry?.gih_wr ?? -1) - (a.telemetry?.gih_wr ?? -1);
         if (s === "alsa_asc") return (a.telemetry?.alsa ?? 99) - (b.telemetry?.alsa ?? 99);
         if (s === "cmc_asc") return (a.cmc - b.cmc) || a.name.localeCompare(b.name);
@@ -820,10 +865,13 @@
           const gih = c.telemetry?.gih_wr;
           const alsa = c.telemetry?.alsa;
           const rChar = (c.rarity || "c")[0];
+          const gFull = primaryGradeText(c);
+          const gShort = shortGrade(gFull);
           return `
             <div class="card-tile" data-idx="${idx}">
               <div class="card-tile-img-wrap">
                 ${c.image_uri ? `<img class="card-tile-img" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
+                ${gShort ? `<span class="grade-overlay ${gradeClass(gFull)}">${escapeHtml(gShort)}</span>` : ""}
               </div>
               <div class="card-tile-foot">
                 <span class="pill rarity-${rChar}" style="padding:1px 5px;">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
@@ -846,6 +894,8 @@
         const alsa = c.telemetry?.alsa;
         const pt = c.power != null ? `${c.power}/${c.toughness}` : (c.loyalty ? `L:${c.loyalty}` : "");
         const rChar = (c.rarity || "c")[0];
+        const gFull = primaryGradeText(c);
+        const gShort = shortGrade(gFull);
         return `
           <div class="card-item" data-idx="${idx}">
             ${c.image_uri ? `<img class="card-thumb" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
@@ -859,6 +909,7 @@
                 <span>${escapeHtml(pt)}</span>
               </div>
               <div class="card-meta">
+                ${gShort ? `<span class="pill ${gradeClass(gFull)}" style="font-weight:800;">${escapeHtml(gShort)}</span>` : ""}
                 <span class="pill rarity-${rChar}">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
                 ${gih != null ? `<span class="pill ${wrClass(gih)}">GIH ${gih.toFixed(1)}%</span>` : `<span class="pill">GIH —</span>`}
                 ${alsa != null ? `<span class="pill">ALSA ${alsa.toFixed(2)}</span>` : ""}
@@ -878,6 +929,7 @@
 
     function openCardModal(c) {
       const t = c.telemetry;
+      const g = c.grades || {};
       const modal = $("modalContent");
       modal.innerHTML = `
         <div class="modal-head">
@@ -888,6 +940,16 @@
           <button class="modal-close" id="closeModalBtn">✕</button>
         </div>
         ${c.image_uri ? `<img class="card-img" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
+        ${(g.my_grade || g.lr_grade) ? `
+          <div class="stat-grid" style="margin-bottom:10px;">
+            <div class="stat-card"><div class="stat-val ${gradeClass(g.my_grade)}" style="font-size:18px;">${escapeHtml(g.my_grade || "—")}</div><div class="stat-lbl">Post-Format Grade</div></div>
+            <div class="stat-card"><div class="stat-val ${gradeClass(g.lr_grade)}" style="font-size:18px;">${escapeHtml(g.lr_grade || "—")}</div><div class="stat-lbl">LR 789/790 Grade</div></div>
+          </div>` : ""}
+        ${(c.layer2_notes || []).length ? `
+          <div class="filter-group" style="margin-bottom:10px;">
+            <div class="filter-label"><span>Layer 2 Notes</span></div>
+            ${c.layer2_notes.map((n) => `<div style="font-size:13px;color:var(--text);">${escapeHtml(n.note || n)}</div>`).join("")}
+          </div>` : ""}
         <div class="oracle-box">${escapeHtml(c.oracle_text || "(No oracle text)")}</div>
         <div class="stat-grid">
           <div class="stat-card"><div class="stat-val">${t?.gih_wr != null ? t.gih_wr.toFixed(1) + "%" : "—"}</div><div class="stat-lbl">17Lands GIH WR</div></div>

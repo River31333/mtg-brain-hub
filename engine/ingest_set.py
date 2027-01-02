@@ -371,6 +371,7 @@ def build_card_record(
     interactions = existing.get("interactions", []) if existing else []
     layer3_verdict = existing.get("layer3_verdict", "[Pending Data Audit]") if existing else "[Pending Data Audit]"
     telemetry = existing.get("telemetry", None) if existing else None
+    grades = existing.get("grades", None) if existing else None
 
     return {
         "oracle_id": card["oracle_id"],
@@ -408,6 +409,7 @@ def build_card_record(
         "scryfall_uri": card.get("scryfall_uri", ""),
         # Layer 1.5: 17Lands Telemetry (populated by engine/merge_telemetry.py)
         "telemetry": telemetry,
+        "grades": grades,
         # Layer 2: Tagged Hypotheses (preserved across Layer 1 refreshes)
         "layer2_notes": layer2_notes,
         "interactions": interactions,
