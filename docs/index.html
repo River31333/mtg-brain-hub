@@ -132,17 +132,85 @@
       border-color: var(--accent);
     }
 
-    /* Card List */
+    /* Card Grid (Default Visual Mode) */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .card-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+    .card-tile:active { border-color: var(--accent); transform: scale(0.985); }
+    .card-tile-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 488 / 680;
+      background: #0d121b;
+    }
+    .card-tile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-tile-foot {
+      padding: 6px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .card-tile-name {
+      padding: 0 8px 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Card List with Thumbnail */
     .card-item {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 11px 12px;
+      padding: 9px 10px;
       margin-bottom: 8px;
       cursor: pointer;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
       transition: border-color 0.15s;
     }
     .card-item:active { border-color: var(--accent); }
+    .card-thumb {
+      width: 64px;
+      height: 89px;
+      border-radius: 6px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #0d121b;
+    }
+    .card-body { flex: 1; min-width: 0; }
+    .view-toggle {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .view-btns { display: flex; gap: 6px; }
     .card-top {
       display: flex;
       justify-content: space-between;
@@ -391,7 +459,16 @@
   <main class="main">
     <!-- Cards View -->
     <section class="view active" id="view-cards">
-      <div class="chip-row" id="quickColorChips"></div>
+      <div class="view-toggle">
+        <div class="chip-row" id="quickColorChips" style="margin-bottom:0;"></div>
+      </div>
+      <div class="view-toggle" style="margin-top:6px;">
+        <span style="font-size:12px;color:var(--muted);">Tap any card for details</span>
+        <div class="view-btns">
+          <button type="button" class="chip active" id="viewGridBtn">🖼️ Grid</button>
+          <button type="button" class="chip" id="viewListBtn">☰ List</button>
+        </div>
+      </div>
       <div id="cardList"></div>
     </section>
 
@@ -503,6 +580,7 @@
       bundle: null,
       cards: [],
       filtered: [],
+      viewMode: "grid", // grid | list
       search: "",
       sort: "cn",
       colors: new Set(),
@@ -596,6 +674,19 @@
         renderFilterChips();
         applyFilters();
       });
+      $("viewGridBtn").addEventListener("click", () => {
+        state.viewMode = "grid";
+        $("viewGridBtn").classList.add("active");
+        $("viewListBtn").classList.remove("active");
+        renderCards();
+      });
+      $("viewListBtn").addEventListener("click", () => {
+        state.viewMode = "list";
+        $("viewListBtn").classList.add("active");
+        $("viewGridBtn").classList.remove("active");
+        renderCards();
+      });
+
       $("applyFiltersBtn").addEventListener("click", () => switchTab("cards"));
 
       $("cardModal").addEventListener("click", (e) => {
@@ -723,6 +814,33 @@
         list.innerHTML = `<div class="empty-state">No cards match your current filters.</div>`;
         return;
       }
+
+      if (state.viewMode === "grid") {
+        list.innerHTML = `<div class="card-grid">` + state.filtered.map((c, idx) => {
+          const gih = c.telemetry?.gih_wr;
+          const alsa = c.telemetry?.alsa;
+          const rChar = (c.rarity || "c")[0];
+          return `
+            <div class="card-tile" data-idx="${idx}">
+              <div class="card-tile-img-wrap">
+                ${c.image_uri ? `<img class="card-tile-img" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
+              </div>
+              <div class="card-tile-foot">
+                <span class="pill rarity-${rChar}" style="padding:1px 5px;">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
+                ${gih != null ? `<span class="pill ${wrClass(gih)}" style="padding:1px 5px;">${gih.toFixed(1)}%</span>` : `<span class="pill" style="padding:1px 5px;">—</span>`}
+                ${alsa != null ? `<span style="color:var(--muted);font-size:10px;">A${alsa.toFixed(1)}</span>` : ""}
+              </div>
+              <div class="card-tile-name">${escapeHtml(c.name)}</div>
+            </div>
+          `;
+        }).join("") + `</div>`;
+
+        list.querySelectorAll(".card-tile").forEach((el) => {
+          el.addEventListener("click", () => openCardModal(state.filtered[Number(el.dataset.idx)]));
+        });
+        return;
+      }
+
       list.innerHTML = state.filtered.map((c, idx) => {
         const gih = c.telemetry?.gih_wr;
         const alsa = c.telemetry?.alsa;
@@ -730,21 +848,24 @@
         const rChar = (c.rarity || "c")[0];
         return `
           <div class="card-item" data-idx="${idx}">
-            <div class="card-top">
-              <div class="card-name">${escapeHtml(c.name)}</div>
-              <div class="card-mana">${escapeHtml(c.mana_cost || (c.color_bucket === "Land" ? "Land" : ""))}</div>
-            </div>
-            <div class="card-sub">
-              <span>${escapeHtml(c.type_line)}</span>
-              <span>${escapeHtml(pt)}</span>
-            </div>
-            <div class="card-meta">
-              <span class="pill rarity-${rChar}">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
-              ${gih != null ? `<span class="pill ${wrClass(gih)}">GIH ${gih.toFixed(1)}%</span>` : `<span class="pill">GIH —</span>`}
-              ${alsa != null ? `<span class="pill">ALSA ${alsa.toFixed(2)}</span>` : ""}
-              ${c.pauper_legal ? `<span class="pill">Pauper</span>` : ""}
-              ${c.battle_box_eligible ? `<span class="pill">BB</span>` : ""}
-              ${(c.otags || []).slice(0, 2).map((t) => `<span class="pill tag">${escapeHtml(t)}</span>`).join("")}
+            ${c.image_uri ? `<img class="card-thumb" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
+            <div class="card-body">
+              <div class="card-top">
+                <div class="card-name">${escapeHtml(c.name)}</div>
+                <div class="card-mana">${escapeHtml(c.mana_cost || (c.color_bucket === "Land" ? "Land" : ""))}</div>
+              </div>
+              <div class="card-sub">
+                <span>${escapeHtml(c.type_line)}</span>
+                <span>${escapeHtml(pt)}</span>
+              </div>
+              <div class="card-meta">
+                <span class="pill rarity-${rChar}">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
+                ${gih != null ? `<span class="pill ${wrClass(gih)}">GIH ${gih.toFixed(1)}%</span>` : `<span class="pill">GIH —</span>`}
+                ${alsa != null ? `<span class="pill">ALSA ${alsa.toFixed(2)}</span>` : ""}
+                ${c.pauper_legal ? `<span class="pill">Pauper</span>` : ""}
+                ${c.battle_box_eligible ? `<span class="pill">BB</span>` : ""}
+                ${(c.otags || []).slice(0, 2).map((t) => `<span class="pill tag">${escapeHtml(t)}</span>`).join("")}
+              </div>
             </div>
           </div>
         `;
