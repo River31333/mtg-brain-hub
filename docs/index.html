@@ -871,10 +871,9 @@
             <div class="card-tile" data-idx="${idx}">
               <div class="card-tile-img-wrap">
                 ${c.image_uri ? `<img class="card-tile-img" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
-                ${gShort ? `<span class="grade-overlay ${gradeClass(gFull)}">${escapeHtml(gShort)}</span>` : ""}
               </div>
               <div class="card-tile-foot">
-                <span class="pill rarity-${rChar}" style="padding:1px 5px;">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
+                ${gShort ? `<span class="pill ${gradeClass(gFull)}" style="padding:1px 6px;font-weight:800;">${escapeHtml(gShort)}</span>` : `<span class="pill rarity-${rChar}" style="padding:1px 5px;">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>`}
                 ${gih != null ? `<span class="pill ${wrClass(gih)}" style="padding:1px 5px;">${gih.toFixed(1)}%</span>` : `<span class="pill" style="padding:1px 5px;">—</span>`}
                 ${alsa != null ? `<span style="color:var(--muted);font-size:10px;">A${alsa.toFixed(1)}</span>` : ""}
               </div>
