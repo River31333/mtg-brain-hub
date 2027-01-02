@@ -71,9 +71,18 @@
         "gns_wr": 52.7,
         "iwd": -1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Even with Flying, Vigilance, and Crew 1, a stat-only 3-mana Vehicle that provides zero upfront value fails Marshall's 'Spell-First' test and loses to 8+ Reach creatures. Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "3fa2d51c-d549-4287-ac3b-76bc72bcd8bc",
@@ -135,9 +144,18 @@
         "gns_wr": 50.6,
         "iwd": -4.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst uncommon in White (46.5% GIH / -4.1 pp IIH). Spending 4 mana for +0/+1 Vigilance and auto-crewing loses to literally any 4-drop creature that crews AND attacks."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "d8e1e9ba-708c-4f54-abc3-817004a2f2ac",
@@ -217,9 +235,18 @@
         "gns_wr": 53.3,
         "iwd": 4.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite 1-drop (61.9% OH WR) that applies early pressure and then pivots into a repeatable 1/1 Lifelink Cat factory once the ground stalls. Clean, interactive rare that fits every White macro-role."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "acff6e5c-7f25-4ae1-8672-8672450ad844",
@@ -287,9 +314,18 @@
         "gns_wr": 53.8,
         "iwd": -1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Passable 1-drop Mount strictly in RW (+0.8 pp) and catastrophic in WU (-6.0 pp). Remember the rules trap: it never flies on defense even with Vigilance."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+ (RW C)",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "1b05e355-38a5-4307-9d8b-e99ec30f8ed3",
@@ -354,9 +390,18 @@
         "gns_wr": 52.9,
         "iwd": -2.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst White Mount and a clear v1.0 Blueprint mistake. A 4-mana 3/3 that must survive and attack saddled to become relevant is completely outclassed by DFT's 4-drops (-2.8 pp IIH)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "21aaecc7-b9ec-4068-8e47-4dffaa12f102",
@@ -428,9 +473,18 @@
         "gns_wr": 54.2,
         "iwd": 1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The textbook 'Fake Vehicle' that actually works: 5/4 + 1/1 flying Thopter gives you two artifacts for Affinity/Pactdoll Terror and crews itself immediately. Clear upgrade over LR's C- and an aesthetic avatar for the Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "bcd56fbf-fde3-41c2-83f5-9636e92d2893",
@@ -495,9 +549,18 @@
         "gns_wr": 54.1,
         "iwd": 1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean, fair 2-drop Mount (58.0% OH WR) that grows your board and sacrifices to blank removal on countered creatures—classic high-floor monocolor rare you take over clunky gold rares P1P1."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B / B+"
+      }
     },
     {
       "oracle_id": "829e121f-d2fa-40ef-afc7-9b2072a949d7",
@@ -562,9 +625,18 @@
         "gns_wr": 54.5,
         "iwd": 0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Fragile 3/1 body dies to DFT's abundant 1/1 tokens and Dynamite Diver, but granting Flying on main-phase Saddle/Crew is one of RW and GW's few ways to punch past Green's ground wall."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C (RW/GW C+)",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "c86bac69-96d6-4b9f-87e4-2d7faecaa112",
@@ -629,9 +701,18 @@
         "gns_wr": 53.4,
         "iwd": -1.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Fragile 2/3 lord that only posts positive numbers in RW (+0.6 pp) because Mounts are scarce outside GW/RW and stat-only Vehicles fail in DFT. Downgrade sharply from LR's BA B-."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+ (RW C)",
+        "lr_grade": "BA B-"
+      }
     },
     {
       "oracle_id": "49ca0ca8-0733-4aa9-bd0c-1c661725b81b",
@@ -697,9 +778,18 @@
         "gns_wr": 53.7,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean, unexciting bread-and-butter common. Sorcery speed hurts the creature-damage mode, yet maindeckable Shatter in a 41-Vehicle format keeps it safely at C in paper Bo3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "9b1d79b7-a812-4f48-9be0-789294da3b56",
@@ -765,9 +855,18 @@
         "gns_wr": 53.8,
         "iwd": -2.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "4 mana for a single +1/+1 counter on a Mount/Vehicle is unplayably slow—basically a vanilla 3/3 that drags decks down (-2.8 pp IIH)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "0ea2c5ad-2982-4041-8c9d-a1d31ced11aa",
@@ -837,9 +936,18 @@
         "gns_wr": 52.9,
         "iwd": 3.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Slightly below LR's B because 1-MV Plow Through and abundant artifact hate turn a 6-mana O-Ring Vehicle into a real tempo blowout risk. Still a strong B- thanks to 1-mana Cycling {W} and Tune Up/Back on Track synergy."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "04dcda3b-3401-4523-8b97-b700a14feb36",
@@ -906,9 +1014,18 @@
         "gns_wr": 54.8,
         "iwd": 2.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Far stronger than LR's pre-format C- because DFT is a 9-turn Green-fatty format where 4+ toughness is everywhere. Wheeling ~30% of the time makes it the cleanest paper-pod signal that White is open."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "28673657-f05f-4b0a-b80c-939773abdefb",
@@ -979,9 +1096,18 @@
         "gns_wr": 54.3,
         "iwd": 5.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "True B+ uncommon and White's cleanest P1P1 pull. A 2/3 Lifelink Mount on turn 2 stabilizes the draw, races aggro, and tutors Plains to solve paper Bo3's 20% mulligan/land-drop tax without ever bricking like a Vehicle."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "3b319540-4db1-43d3-8f4d-f5a276ad78e4",
@@ -1051,9 +1177,18 @@
         "gns_wr": 52.5,
         "iwd": 6.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier White Mount rare (+6.3 pp IIH). Ward {2} protects it into T6, and tutoring a 3-drop blocker, Perilous Snare, or Lotusguard Disciple on attack solves Saddle's crackback weakness."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+ / A-"
+      }
     },
     {
       "oracle_id": "c0bc3704-9bf9-4039-b3f8-205c1e5eb6e9",
@@ -1122,9 +1257,18 @@
         "gns_wr": 52.6,
         "iwd": 2.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid WU/WB artifact payoff that blocks early and closes in the air as a 3/4 or 4/4 Flyer, though unplayable in GW/RW. Right where LR had it."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C+",
+        "lr_grade": "BA C+/B-"
+      }
     },
     {
       "oracle_id": "c4272676-a38a-4b23-988e-9cdb2feb46c1",
@@ -1190,9 +1334,18 @@
         "gns_wr": 52.3,
         "iwd": -2.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Even in its supposed WU home it drags win rates down (-1.2 to -6.0 pp everywhere). An 0/4 that applies zero pressure and only crews Vehicles is a classic trap."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "D (BA C)"
+      }
     },
     {
       "oracle_id": "97c29db0-b3e1-4704-afe8-5218250c044c",
@@ -1261,9 +1414,18 @@
         "gns_wr": 54.1,
         "iwd": -1.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Biggest White pre-format miss—LR had it tied for best White common at C+, but a 2/2 First Strike only on your turn gets brick-walled by T3–T4 Green fatties and drags WR down (-1.8 pp IIH)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "ecef9e3d-dce8-405f-bba3-14732444258f",
@@ -1329,9 +1491,18 @@
         "gns_wr": 54.2,
         "iwd": -2.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Functional 1-MV trick, but lacking Lifelink/Indestructible (unlike Take Up the Shield) and carrying a clunky Cycling {2} tax leaves it underwhelming. Keep strictly as a Pit Stop aggro patch."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "17fae94e-558f-449a-b30c-e3c37a068b79",
@@ -1399,9 +1570,18 @@
         "gns_wr": 52.5,
         "iwd": -3.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "No enchantment triggers and +1/+1 never beats Migrating Ketradon math. Confirmed F (48.7% GIH / -3.9 pp IIH); hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "D-"
+      }
     },
     {
       "oracle_id": "1139ee31-cb6e-4ae6-a08b-252c46b2db97",
@@ -1470,9 +1650,18 @@
         "gns_wr": 54.4,
         "iwd": -1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Dense Reach in DFT blunts its 2/2 flying body, keeping it below global average. Protect it only as a context-dependent RW/GW trick or Guardian Sunmare tutor lock."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (BA C+ RW/Sunmare)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "7ffb8c2e-1737-4df3-b310-384a5000bfa5",
@@ -1546,9 +1735,18 @@
         "gns_wr": 54.0,
         "iwd": 2.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "White's best 1-drop and the lone C/U 1-MV Speed starter in the entire set (giving WB/RW a turn-1 edge BR lacks). Leaves two artifact bodies for Esper drain; strictly keep out of multi-set Jumpstart boxes due to Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+ / B-"
+      }
     },
     {
       "oracle_id": "cff7499a-44b0-4a2a-b96c-ed2cafb1a90d",
@@ -1618,9 +1816,18 @@
         "gns_wr": 53.0,
         "iwd": 9.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "White's #1 bomb (62.1% GIH / +9.1 pp IIH): splashable Oblivion Ring that starts Speed, pumps your board at Max Speed, and can be tutored straight into play by Guardian Sunmare. Watch A-/B+ ceiling in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "2af236b0-6b30-4ddc-8735-864d2ffad68e",
@@ -1690,9 +1897,18 @@
         "gns_wr": 53.2,
         "iwd": -1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Too slow to help you reach Max Speed; Vigilance + Double Strike only matters in grindy WB stalls (+0.3 pp WB, -3 pp WU). Easy cut in Remasters and Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+ (WB C-)",
+        "lr_grade": "BA C"
+      }
     },
     {
       "oracle_id": "89e209f3-c474-453f-9659-ccebfc88bc0f",
@@ -1756,9 +1972,18 @@
         "gns_wr": 54.0,
         "iwd": 3.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "My pick for White's #1 common and better than any Blue common in the set. Instant-speed 1W exile cleanly answers Green's 6/6s, Indestructible Gods, and BG recursion—bump it from LR's C+ to a solid B-."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "814f30a1-c0d6-4243-839d-0645d7bcbe4c",
@@ -1831,9 +2056,18 @@
         "gns_wr": 53.5,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Leaving a 1/1 Pilot prevents classic Aura blowouts and swings races in RW/Sealed, but -2.7 pp in WB proves it's a trap in slower Esper shells. Downgrade from LR's C+."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (RW C+)",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "7903666e-7803-4cfc-9ed9-482a6b577c96",
@@ -1898,9 +2132,18 @@
         "gns_wr": 49.9,
         "iwd": 5.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pure WU artifact-creature build-around (+5.4 pp IIH when supported, clunky Crew 6 brick otherwise). Noticeably stronger in WU Artifacts than RW/GW since Mounts aren't artifacts."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "BA B (D off-plan)",
+        "lr_grade": "F (BA A-)"
+      }
     },
     {
       "oracle_id": "92d28545-4403-4c24-8547-efab4dde6a53",
@@ -1965,9 +2208,18 @@
         "gns_wr": 54.1,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Crew 2 kills this in Limited despite its sneaky rules edge (taxing Crew, Saddle, Exhaust, and mana abilities by {2}). Mostly a Constructed/Bo3 sideboard piece."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "8f7479e6-b2bd-46b1-96ad-34deb43565c1",
@@ -2035,9 +2287,18 @@
         "gns_wr": 53.0,
         "iwd": 3.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Slightly below its pre-format hype (55.9% GIH) because White aggro/GW don't want a 5-mana Wrath, yet stripping Indestructible + wiping Vehicles with Cycling {2} creates miserable groan-test blowouts. Cut in Remaster/Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (Cut in Remaster)",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "0f1ada92-538b-40cb-9bf3-5c415f5325e6",
@@ -2100,9 +2361,18 @@
         "gns_wr": 52.4,
         "iwd": -1.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Poster child for DFT's failed common Vehicles: Scry 2 doesn't justify a non-creature draw that can't block and trades down into every Green 2-drop."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "9ca808c5-9338-4199-a45b-df1a1a20625e",
@@ -2167,9 +2437,18 @@
         "gns_wr": 54.5,
         "iwd": 0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly reliable 2-MV 3/3 artifact creature that blocks 2-drops, crews Crew 3, feeds WU Affinity, and gets tutored by Fang-Druid Summoner. Legendary supertype barely hurts in singleton/2x pools."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "46b36d25-25bd-48c5-9a53-75230bb27dee",
@@ -2238,9 +2517,18 @@
         "gns_wr": 53.7,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Modest filler that overperforms slightly in WB Orzhov once Max Speed turns it into a 3/4 Vigilance Flyer—clear cut in WU (-3.6 pp) and replaceable in Remasters."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (WB C)",
+        "lr_grade": "D+ / C-"
+      }
     },
     {
       "oracle_id": "aaa14260-2537-4668-8517-c825118777cc",
@@ -2304,9 +2592,18 @@
         "gns_wr": 51.7,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Classic Multi-Shadow gem that LR missed (graded F). Worthless in generic aggro, but reanimating a cycled Thundering Broodwagon or Detention Chariot as a permanent creature is a legit Abzan/WB/WU plan."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "BA C+ (F off-plan)",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "5e512ce9-5e2e-4ec3-9486-a10c63cff299",
@@ -2371,9 +2668,18 @@
         "gns_wr": 53.2,
         "iwd": -0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Double-White Saddle 4 is clunky and gets wrecked by instant-speed Bounce Off, though Deathless Pilot solo-saddling it creates niche board-stall equity. Skip in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (RW/GW)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "a3023de2-61e7-4f46-aa4a-09d08ee7d939",
@@ -2455,9 +2761,18 @@
         "gns_wr": 51.3,
         "iwd": 5.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Polarized mythic (4WWW is harsh in paper Bo3), but Cycling {X}{2}{W} for Pilot tokens makes it un-brickable early while setting up devastating Tune Up or Back on Track reanimation."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "8f40d73b-9106-448e-8649-5d62939f0d38",
@@ -2522,9 +2837,18 @@
         "gns_wr": 52.9,
         "iwd": 3.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format upgrade over LR's C- (56.4% GIH / +3.5 pp IIH). As a 1-MV artifact with Scry 1 and Crew 1, it's cheap Esper artifact glue early and turns stalled Pilot/Thopter boards into a growing flyer late."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "87e8c044-5f83-437d-a89e-8a95559045f6",
@@ -2590,9 +2914,18 @@
         "gns_wr": 52.9,
         "iwd": 2.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Huge post-format flip from LR's D, but strictly a WU/Esper threshold card—it double-counts for Affinity (artifact on board + {1} discount) and jumps +3.4 pp at 3 copies to power out T4 Broadcast Rambler."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "D (BA WU)"
+      }
     },
     {
       "oracle_id": "d8956775-fda8-475d-9e8a-b61196a958ea",
@@ -2659,9 +2992,18 @@
         "gns_wr": 52.3,
         "iwd": 3.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Huge post-format flip from LR's D (55.9% GIH / +3.6 pp IIH). In UB/WU board stalls, it reaches Max Speed via Pactdoll/Wickerfolk without attacking and mills opponents out off every draw and cycle—skip in GU."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "BA B- (D off-plan)",
+        "lr_grade": "D (BA B)"
+      }
     },
     {
       "oracle_id": "d9c29e6e-5949-4599-bf74-b9539e753f76",
@@ -2725,9 +3067,18 @@
         "gns_wr": 54.2,
         "iwd": 1.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "DFT's #1 skill-gap common (55.9% GIH): mediocre if fired blindly in UR aggro, but devastating when held to blow out Crew activations, reset Exhaust counters, or buy turns for Riverchurn Monument. Cap at 2 maindeck in paper Bo3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+ (B- Skilled)",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "4bbc5df9-60d7-46c1-8856-91c9c74abf18",
@@ -2791,9 +3142,18 @@
         "gns_wr": 52.6,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Niche 2-mana 0/8 wall (53.6% GIH / +1.0 pp IIH) that single-handedly buys time for Riverchurn Monument/Aether Syphon decks and gets tutored by Fang-Druid Summoner."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (BA C+)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "4d739edc-4e02-4b35-a2a0-e9685c6e2889",
@@ -2861,9 +3221,18 @@
         "gns_wr": 53.7,
         "iwd": 2.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Efficient 2-mana 2/1 Flying artifact creature (55.9% GIH) that pressures early, feeds Affinity/Pactdoll, and threatens a {U} Spell Pierce shield against sweepers and removal. Noticeably stronger in WU/UB/UR than GU."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B-"
+      }
     },
     {
       "oracle_id": "e16e2199-d821-49fd-94a0-30ecebd8bd4c",
@@ -2928,9 +3297,18 @@
         "gns_wr": 54.3,
         "iwd": 1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Blue's #1 universal common (56.2% GIH) and effectively 2U hard removal in DFT because Black lacks a sacrifice theme, it blanks static abilities on Gods/Vehicles, and it denies BG graveyard recursion. Watch out for Veteran Beastrider untapping through it."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "fdbd8a95-1dc8-4df2-bab0-a93d1941a405",
@@ -2998,9 +3376,18 @@
         "gns_wr": 51.8,
         "iwd": 0.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Classic nostalgia trap (52.4% GIH / 48.5% OH WR): posts ~-1.0 pp even inside WU/UB because 5UU is too clunky early and 5/6 gets stonewalled by Green's 6/6s. Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "f0f83ab8-6185-4139-b41e-a11500036915",
@@ -3071,9 +3458,18 @@
         "gns_wr": 51.8,
         "iwd": -0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Weakest Blue creature common (51.3% GIH / -0.5 pp IIH). A 3-mana 2/2 Flyer gets embarrassed by DFT's 8 Reach creatures and rarely matters in Speed shells."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "045488b3-0206-4dcd-91ab-59ec542f06c0",
@@ -3142,9 +3538,18 @@
         "gns_wr": 53.4,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Sneaky glue piece (54.4% GIH) that taps for {U} to cast artifacts OR pay for Exhaust and Cycling from hand—accelerating T3 Pactdoll Terror in UB/WU, but expendable in GU/UR."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C (D off-plan)",
+        "lr_grade": "BA C-"
+      }
     },
     {
       "oracle_id": "8abeaa77-d455-47e7-bf60-aefb94ab83fb",
@@ -3213,9 +3618,18 @@
         "gns_wr": 53.3,
         "iwd": 1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format flip from LR's D (55.0% GIH / +1.7 pp IIH). Instant-speed {1}{U} Cycling for -3/-0 is a metagame dagger that blanks Run Over bite spells, lets your attackers eat Engine Rat/Venomsac Lagac for a 2-for-1, and fogs for Riverchurn."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "a0a7319d-9441-4aed-a351-9ff3fb3b1d9e",
@@ -3282,9 +3696,18 @@
         "gns_wr": 52.8,
         "iwd": 2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Textbook 'Spell-First' Vehicle (55.3% GIH / +2.5 pp IIH): ETB Mulldrifter draw-2 justifies the 5-mana tag, and Transit Mage tutors it cleanly in WU/UB. Avoid in GU (-1.4 pp) where you prefer 0 Vehicles."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+ (D+ in GU)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "8cadf9c0-9a63-4cde-a6be-0ae86890c831",
@@ -3354,9 +3777,18 @@
         "gns_wr": 53.7,
         "iwd": 1.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly solid 3-mana 2/3 Vigilance Pirate (55.2% GIH) that blocks early, loots/grows via Exhaust {1}{U}, and bridges GU Exhaust with UR Discard. Often wheels late."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C- / C"
+      }
     },
     {
       "oracle_id": "dac33359-0317-4b11-9078-fccfd2321e53",
@@ -3426,9 +3858,18 @@
         "gns_wr": 51.6,
         "iwd": 4.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Classic Esper Affinity payoff (56.4% GIH / +4.7 pp IIH) that routinely comes down as a 2-mana 3/4 Flyer in WU/UB—especially alongside Voyager Quickwelder double-counting. Unplayable in GU/UR."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA B- (D off-plan)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "c9f8651a-4118-4d80-902e-60473e81d3a9",
@@ -3490,9 +3931,18 @@
         "gns_wr": 53.3,
         "iwd": 0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean defensive 'Fake Vehicle' design (54.1% GIH): always a 3/3 artifact blocker on the opponent's turn to halt aggro and feed Esper Affinity. Cut in GU (-2.5 pp)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C (D in GU)",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "35142b01-4b8d-4335-a943-a3172fa04573",
@@ -3560,9 +4010,18 @@
         "gns_wr": 53.0,
         "iwd": 6.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Huge upgrade from LR's C (59.7% GIH / 60.3% OH WR / +6.6 pp IIH). A 1-drop that sits quietly early and then Exhausts as a massive Braingeyser late is tailor-made for DFT's 9-turn marathon."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "aaafcd69-6295-4d79-8e67-98df0c9bae88",
@@ -3638,9 +4097,18 @@
         "gns_wr": 51.9,
         "iwd": 13.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Blue's sole groan-test mythic bomb (65.3% GIH / +13.3 pp IIH). ETB 3/2 Crew 1 Vehicle + giving all Vehicles Flying + drawing cards on Vehicle hits snowballs out of control immediately. Prime Top-Shave Watchlist candidate."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "01813091-75e8-431b-ba3f-b1ea1ba20a3b",
@@ -3713,9 +4181,18 @@
         "gns_wr": 53.7,
         "iwd": 1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Reliable 4-drop glue (55.4% GIH) that adds a 1/1 flying Thopter artifact to crew Vehicles, trigger Pactdoll, and bridge UR/WU. Rules reminder: the 3/2 Vedalken body itself is NOT an artifact."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "ab7c0256-eea9-4e0d-932d-c25460eed836",
@@ -3780,9 +4257,18 @@
         "gns_wr": 52.1,
         "iwd": 8.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "60.3% GIH (+8.2 pp IIH) Control Magic Vehicle that is also the cleanest answer in DFT to Indestructible Sab-Sunen (the stolen creature can't attack/block, but CAN tap to Crew Possession Engine!). Cut in Remaster/Twobert to reduce non-games."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "A- / A"
+      }
     },
     {
       "oracle_id": "8e7ac64d-42c3-4e3b-9a20-9f09ee9d8a7a",
@@ -3848,9 +4334,18 @@
         "gns_wr": 54.2,
         "iwd": 5.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Mythic-level Exhaust draw engine (59.4% GIH / 59.1% OH) that turns every Exhaust sink into a cantrip and still functions as a Crew 2 Vehicle. Key gameplay discipline: often leave its own Exhaust unactivated to keep the passive draw engine online. Cap at 1x U in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A- (BA)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "1787ac2f-762d-4f3a-b7e5-12db6d3d470d",
@@ -3916,9 +4411,18 @@
         "gns_wr": 49.1,
         "iwd": -2.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Constructed artifact Birthing Pod that fails completely in Limited (46.8% GIH / 5.4% GP). Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "71c714a2-baa9-4082-bc8e-ceadbea231e0",
@@ -3981,9 +4485,18 @@
         "gns_wr": 52.5,
         "iwd": 7.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Biggest rare flip in the entire set: LR graded it F, yet it finished at 59.9% GIH (+7.4 pp IIH). Exhausting to double-mill punishes BG self-mill decks brutally and gives UB/GU control a deterministic 2–4 turn clock—tutorable straight into play via Guidelight Pathmaker."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "A- (BA)",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "03008c7d-c738-473d-a968-1922b2899d1a",
@@ -4049,9 +4562,18 @@
         "gns_wr": 54.7,
         "iwd": 1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean tempo-neutral bounce-draw (56.4% GIH, positive in every Blue pair) that punishes Crew, Saddle, and Exhaust counters. Watch the wording trap: it discounts on 'mana value 1' (NOT '1 or less'), so 0-MV Thopter and Pilot tokens don't reduce its cost."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "1b788680-28e3-4378-9607-bd42acb4fbad",
@@ -4120,9 +4642,18 @@
         "gns_wr": 52.4,
         "iwd": 2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Looks decent globally (54.8% GIH), yet posts -1 to -2 pp deltas in MN #147 because 2UU is mana-hungry and a 2/2 Flyer dies easily before Exhausting. Solid defensive role-player, not a pull into Blue."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "3a46d85b-ce1a-4842-a342-92a5bddb1053",
@@ -4193,9 +4724,18 @@
         "gns_wr": 51.3,
         "iwd": 5.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The other half of UR Izzet's lifeline alongside Marauding Mako: leaps from mediocre at 1x to 59.1% WR at 3x (+5.1 pp IIH). Mandatory 3x U buff in Remaster and 2x Core in Twobert to make UR Discard draftable."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "BA B (D off-plan)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "2f920bf2-6a49-47c2-be3c-9787c377673b",
@@ -4263,9 +4803,18 @@
         "gns_wr": 53.8,
         "iwd": 2.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean 2-mana 1/3 Flyer (55.8% GIH / +2.0 pp IIH) that stonewalls DFT's seven 2-mana 3/1s early and Exhausts into a 3/5 Flyer late. Textbook Jumpstart Exhaust donor."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "5482ddb1-7f7d-492a-aa3d-67c037062cc3",
@@ -4330,9 +4879,18 @@
         "gns_wr": 52.1,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "1/3 Speed starter that asks far too much setup to sacrifice and copy a spell at Max Speed (52.4% GIH). Cut in Twobert and trim in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "cb5ed146-5079-46ef-a3e0-e584fa4467f6",
@@ -4394,9 +4952,18 @@
         "gns_wr": 54.1,
         "iwd": 2.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Underdrafted 2-mana counterspell (ALSA 6.26, 56.2% GIH / +2.1 pp IIH) that shines in UR and GU (+1.7 pp) because DFT's 9-turn marathon is packed with clunky 4–6 MV spells and Vehicles."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "d64b0848-0193-4025-ba62-63ecd8fb9f50",
@@ -4458,9 +5025,18 @@
         "gns_wr": 49.2,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strictly a paper Bo3 sideboard card (49.3% GIH / 8.0% GP) for tagging Stock Up, Haunt the Network, or removal in control mirrors—never maindeck."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D (SB C+)",
+        "lr_grade": "F (SB)"
+      }
     },
     {
       "oracle_id": "23102d8a-3a93-4e83-af5b-401c85ba9dbc",
@@ -4527,9 +5103,18 @@
         "gns_wr": 53.6,
         "iwd": 5.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly one of DFT's nastiest uncommons (59.4% GIH / +5.8 pp IIH). A 5-mana 4/4 artifact creature that bounces a threat AND is the only card in the set that strips opponent Speed—plus it's Transit Mage's #1 tutor target."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B- / B"
+      }
     },
     {
       "oracle_id": "ce55c0a9-3334-440e-ae1b-c04a9e1c3d87",
@@ -4594,9 +5179,18 @@
         "gns_wr": 49.6,
         "iwd": -0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "49.1% GIH (-0.5 pp IIH) and an active trap in UR/UB. Only playable in late-format Chord_O_Calls-style Simic Tempo decks that wheel it pick 12; skip in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D- (C- Simic Tempo)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "2251e34e-4ce8-4452-9dc6-d8cce8583996",
@@ -4658,9 +5252,18 @@
         "gns_wr": 54.0,
         "iwd": 5.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "True #1 Blue uncommon and the set's biggest spell-level flip from LR's C+ (59.6% GIH / +5.6 pp IIH). Looking at 5 cards on turn 3 fixes paper Bo3 land drops and finds bombs with zero fail-case—just remember the rules trap: it does NOT trigger 'draw a card' payoffs like Thopter Fabricator or Aether Syphon."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "8aab9181-c306-471a-8061-9a7a7654dab5",
@@ -4733,9 +5336,18 @@
         "gns_wr": 51.3,
         "iwd": 8.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier UR-to-Esper bridge rare (59.6% GIH / +8.3 pp IIH): every second card drawn spawns a 1/1 flying Thopter artifact that crews itself and triggers Pactdoll Terror. Just remember Stock Up does NOT trigger it."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B / B+"
+      }
     },
     {
       "oracle_id": "c478fb5c-9fde-400d-a2cd-f8c4fa6b957a",
@@ -4800,9 +5412,18 @@
         "gns_wr": 50.7,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clunky 5-mana sorcery swap (51.7% GIH / 47.8% OH WR) that relies on having a disposable Pilot/Thopter on board—Cycling {2} barely rescues it from rotting in hand."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "991efbf1-299d-4892-aeab-8ff9827f7168",
@@ -4869,9 +5490,18 @@
         "gns_wr": 54.0,
         "iwd": 5.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite 4–5 MV artifact toolbox tutor (59.0% GIH / +5.0 pp IIH) fetching Spikeshell Harrier, Memory Guardian, Broadcast Rambler, Hulldrifter, or Possession Engine. Remember Blue has zero C/U 4-MV artifacts, so pair with another color or rares to maximize hits."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+ (BA)",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "bac52ae6-24ee-4c4f-a32c-3eb9859dc025",
@@ -4940,9 +5570,18 @@
         "gns_wr": 54.0,
         "iwd": 0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Downgraded from LR's C: 4 mana is clunky in a format with Bounce Off and Flood the Engine (-1.4 pp in UB), though instant-speed tuck still answers Gods and stops BG recursion in a pinch."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "3f6f4c98-ed7e-4fb1-8bfe-4210a39f77f2",
@@ -5002,9 +5641,18 @@
         "gns_wr": 41.2,
         "iwd": -3.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst rare in the entire set (37.7% GIH / -3.5 pp IIH / 3.3% GP). Does not untap lands—literally a 3-mana do-nothing Vigilance enchantment. Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "6454c457-a278-431a-9e8d-bfd1a966bdde",
@@ -5074,9 +5722,18 @@
         "gns_wr": 51.4,
         "iwd": 2.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Modest 2-mana 0/4 Speed rare (53.5% GIH / +2.1 pp IIH) that blocks 3-power attackers well early and doubles draws at Max Speed, though Blue rarely hits Speed 4 quickly outside UB/WB splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+ (BA B-)",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "6c540822-4ceb-4ebf-b777-da172ada3f1b",
@@ -5144,9 +5801,18 @@
         "gns_wr": 52.0,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strictly copying your OWN creature or artifact caps its floor (52.7% GIH / 49.5% OH WR). Flash + Cycling {2} gives it playable utility in a Set Cube, but easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "6f053f0d-c9c7-4fcd-b218-a29d1d080104",
@@ -5206,9 +5872,18 @@
         "gns_wr": null,
         "iwd": null
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pure Constructed extraction sideboard card (0.2% GP). Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "aaf46eaf-2e01-46ac-b79d-6b70739d11c2",
@@ -5280,9 +5955,18 @@
         "gns_wr": 54.7,
         "iwd": 3.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Protected Gem (57.8% GIH / +3.1 pp IIH; +1.9 pp BG) that reanimates cycled Thundering Broodwagon, Shefet Archfiend, or Agonasaur Rex AND spawns a 1/1 Pilot to immediately crew Crew 3. Negative outside BG/reanimation shells."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "BA B+ (C- off-plan)",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "e97f9c2b-b41e-4f36-9245-77c0ac125647",
@@ -5350,9 +6034,18 @@
         "gns_wr": 53.4,
         "iwd": -4.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Constructed reprint that flops in DFT Limited (49.0% GIH / -4.4 pp IIH) because 'can't block' is fatal in a 9-turn Green-fatty format and Black lacks a sacrifice theme outside Gas Guzzler."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D / F"
+      }
     },
     {
       "oracle_id": "98a61659-9882-417c-9c16-16ebb26f9037",
@@ -5419,9 +6112,18 @@
         "gns_wr": 54.7,
         "iwd": 2.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Sneaky Multi-Shadow superstar (56.9% GIH; +2.3 pp WB, +1.2 pp UB): passes Marshall's 'Spell-First' Vehicle test as a 3-mana Gravedigger artifact with Crew 1 that rebuys removed Pactdoll Terrors and keeps the Esper drain clock ticking."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B-"
+      }
     },
     {
       "oracle_id": "acac15c8-877d-49d4-9b42-90181c05a684",
@@ -5489,9 +6191,18 @@
         "gns_wr": 53.8,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "53.7% GIH replacement-level payoff strictly for BG self-mill (Pothole Mole / Dredger's Insight) with Cycling {2} as a safety valve. Do not play in WB/BR; on the Twobert dead-slot watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (BG C)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "2bdd0bcb-6cfb-48e7-972e-355ff46621a4",
@@ -5565,9 +6276,18 @@
         "gns_wr": 50.2,
         "iwd": 1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major drop from LR's BA B+ (51.9% GIH / 50.0% OH WR): Black lacks enough repeatable discard outside heavy cycling/BR splashes, and the 2/2 Zombie tokens enter TAPPED (cannot crew the Chariot same turn)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C (D off-plan)",
+        "lr_grade": "BA B+"
+      }
     },
     {
       "oracle_id": "d9c4996a-35eb-4d38-9680-57d9d039ed82",
@@ -5636,9 +6356,18 @@
         "gns_wr": 53.7,
         "iwd": 5.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "One of the most oppressive late-game attrition engines in DFT (58.9% GIH / +5.2 pp IIH): embalm Engine Rat on T5 and opponents often concede on sight. CRITICAL NONBO: cannot embalm Vehicles (needs high creature count). Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A- (BA)",
+        "lr_grade": "B- (BA B+)"
+      }
     },
     {
       "oracle_id": "31284a0b-9bd5-4186-bd27-6b16a3597e27",
@@ -5704,9 +6433,18 @@
         "gns_wr": 55.0,
         "iwd": -1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Mediocre globally (53.6% GIH / -1.4 pp IIH) because paying 6 total mana to recur a 2/2 is glacial. Only marginally playable as a 23rd card in BG self-mill to crew Crew 3–4 Vehicles solo."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+ (BG C-)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "88075828-a76e-412d-b738-182f50e3a133",
@@ -5773,9 +6511,18 @@
         "gns_wr": 53.5,
         "iwd": 3.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Esper Affinity Vehicle rare (57.0% GIH / +3.5 pp IIH) that routinely lands for 3–4 mana, destroys an opposing creature while upgrading a Pilot/Grim Bauble into a 2/2, and leaves a 4/3 Crew 2 body."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (BA A-)",
+        "lr_grade": "C (BA A)"
+      }
     },
     {
       "oracle_id": "7e29aae9-815a-4999-ace6-7bc860acde32",
@@ -5842,9 +6589,18 @@
         "gns_wr": 55.1,
         "iwd": 2.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "True #1 Black common (57.8% GIH / 58.3% OH) and DFT's premier on-the-draw equalizer: 1-mana Deathtouch halts early aggro, trades up into Green's 6/6s, and its {5}{B} drain sink closes stalled games. Also the #1 turn-5 embalm target for Cursecloth Wrappings."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "7c98626b-ba97-4d1e-9be7-291480ae8d22",
@@ -5915,9 +6671,18 @@
         "gns_wr": 54.3,
         "iwd": 2.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strong turn-1 Speed rare (56.5% GIH / 59.8% OH WR) that cashes in chump-blockers for cards at Max Speed. Rules trap: sacrifices ONLY another creature or Vehicle—cannot sacrifice Grim Bauble or Outpace Oblivion."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "26c09127-8225-4ba2-9f97-f5558b1c41b5",
@@ -5986,9 +6751,18 @@
         "gns_wr": 54.5,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Whiffs ~60% of the time against Vehicle-heavy hands and actively pumps opposing Mako/Skyray, yet a 3-mana 2/1 (3/2 Menace at Max Speed) that starts Speed still posts 55.4% GIH in Mardu WB/BR shells. Take below Spin Out."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C (BR/WB C+)",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "e16f79c1-ffbb-4893-b62a-d4e9d15e2b16",
@@ -6066,9 +6840,18 @@
         "gns_wr": 53.6,
         "iwd": 4.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strong, fun 4-mana 3/4 rare (58.0% GIH / +4.3 pp IIH) that snowballs card advantage and Treasures whenever your evasive creatures (Wickerfolk, Thopters) connect."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B / B+"
+      }
     },
     {
       "oracle_id": "431d6a2b-e22c-4921-a5f1-dd672f764f78",
@@ -6133,9 +6916,18 @@
         "gns_wr": 54.8,
         "iwd": 2.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "1-mana artifact removal (-2/-2) that stays on board for Affinity and Pactdoll Terror, fuels Hellish Sideswipe, and cashes in for Surveil 2 late (57.6% GIH / +2.8 pp IIH). Verified Tier-1 Paper Pauper staple."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "bd31487e-e95a-4d90-8c85-742aa83c3e90",
@@ -6200,9 +6992,18 @@
         "gns_wr": 54.4,
         "iwd": 0.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "3-mana 3/2 filler (54.4% GIH) that punches above its weight strictly in low-curve BR/WB (+0.2/+0.4 pp) by letting 1–2 drops trade up and Surveil; -2.3 to -2.5 pp in UB/BG. Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C- (BR C)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "d919d8e9-d1ba-42de-9884-12e38dca78ac",
@@ -6270,9 +7071,18 @@
         "gns_wr": 53.4,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Context-dependent 1-mana removal (54.5% GIH / +1.1 pp IIH) that shines specifically in UB/WB Esper alongside Grim Bauble, Nesting Bot tokens, and expendable Vehicles (-3.0 pp in BG)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C (D- in BG)",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "eb100b3b-bc3f-48f3-8f28-bb2d80225ea9",
@@ -6347,9 +7157,18 @@
         "gns_wr": 54.3,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format flip from LR's D (55.2% GIH): a 3-mana 2/2 Zombie that starts Speed and then Demonic Tutors for Spin Out or Risen Necroregent at Max Speed. Core BR/WB Speed glue; cut in BG/UB."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "121bd1af-da21-4937-a911-377c5b430796",
@@ -6414,9 +7233,18 @@
         "gns_wr": 54.6,
         "iwd": 0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's pre-format D (55.0% GIH / 56.7% OH): snagging a bomb artifact or creature on turn 1 while exiling it away from BG recursion is legit, though Cycling {3} is clunky. Best in Mardu and paper Bo3 sideboards."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "C (SB B-)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "d85f5edb-60a8-4abd-82b0-f9a58f3d4185",
@@ -6480,9 +7308,18 @@
         "gns_wr": 53.5,
         "iwd": -1.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "1BB for a 7/2 vanilla trades down into every 1/1 Pilot/Thopter token and Grim Bauble (52.1% GIH / -1.3 pp IIH). Only fringe playable with Fang-Druid Summoner; cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "3ef03540-b538-466d-aa3c-da6750117ba4",
@@ -6550,9 +7387,18 @@
         "gns_wr": 53.3,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Underperforming Death's Shadow Vehicle mythic (52.9% GIH / -0.4 pp IIH). Crew 2 and dead early stats make it mostly a slow-mirror Bo3 card-draw engine; easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+ (SB C)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "f9dce026-2653-4793-b949-357b08a936ea",
@@ -6620,9 +7466,18 @@
         "gns_wr": 54.2,
         "iwd": -0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Underperforms LR's C/C+ (53.4% GIH / -0.8 pp IIH; <-1.0 pp in every Black pair) because -1/-1 rarely kills anything past turn 2 in DFT's fatty meta. Cycling {B} keeps it alive as a paper Bo3 sideboard card."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+ (SB C+)",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "f0e85b74-12fb-4d63-853e-7a3f41f731b4",
@@ -6684,9 +7539,18 @@
         "gns_wr": 54.2,
         "iwd": 2.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "DFT's cleanest Black combat trick (56.2% GIH / +2.0 pp IIH), letting a 1/1 Pilot eat a 6/6 Ketradon and keep a +1/+1 counter. Shines in WB/BR (+0.5/+0.7 pp), weaker in UB/BG; respect MN #148's hard 2x cap."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "087d2e42-c69f-4cd2-b2e3-e0b64ac2893b",
@@ -6753,9 +7617,18 @@
         "gns_wr": 54.3,
         "iwd": 2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Massive post-format flip from LR's D (56.8% GIH / 57.0% OH / +2.5 pp IIH). Black's ONLY universally positive uncommon—starts Speed on turn 2, clears early creatures/Vehicles, and cashes in for life late. Exclude from multi-set Jumpstart due to Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "f35aace7-57b5-44b8-91d2-4710eb7d5548",
@@ -6825,9 +7698,18 @@
         "gns_wr": 54.8,
         "iwd": -0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Modest 3-mana 2/3 Speed starter globally (54.5% GIH), but leaps to +1.1 pp in BR Rakdos where its repeatable {2} pump sink and graveyard draw face less mana competition."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C- (BR C+)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "e02fff6b-9ee4-474f-97fc-d70d4bc8001b",
@@ -6893,9 +7775,18 @@
         "gns_wr": 53.4,
         "iwd": 4.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The defining Esper/BR multiples engine (54.3% at 1x -> ~59% at 4x; +4.2 pp IIH) and a Tier-1 Paper Pauper staple. Drains through board stalls and ticks Speed passively—just NEVER play it in BG Golgari (-2.4 pp anti-synergy)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (D- in BG)",
+        "lr_grade": "BA C / C+"
+      }
     },
     {
       "oracle_id": "78957246-4092-4f4a-80e3-142e24226962",
@@ -6960,9 +7851,18 @@
         "gns_wr": 54.5,
         "iwd": 3.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Hyper-efficient 2-mana removal rare (58.2% GIH / +3.7 pp IIH) that mills 2 first (always killing MV <=2 on an empty yard) and scales to destroy any creature, planeswalker, or Vehicle in BG/Esper."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "6b2ffdb8-3681-4d64-ac03-8c860082e60e",
@@ -7026,9 +7926,18 @@
         "gns_wr": 52.5,
         "iwd": -0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed Vehicle flop (51.7% GIH / 49.8% OH WR): 4 mana for a Crew 2 4/3 that forces a single discard fails the 'Spell-First' test completely. Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "527cc22f-b471-4a84-93a8-be56193a9723",
@@ -7103,9 +8012,18 @@
         "gns_wr": 53.4,
         "iwd": 0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Paul's #1 most-feared turn-5 card in BR Speed (+0.8 pp BR, 0.0 WB), yet drags down global GIH (53.9%) because it's a -3.4 pp trap as a lone Speed card in BG. Draft strictly inside dedicated BR/WB Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA B- (D off-plan)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "a7c55495-6aca-4d17-b61a-cab8fa38b9f4",
@@ -7168,9 +8086,18 @@
         "gns_wr": 53.9,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly upgraded from LR's D (54.6% GIH) because hitting your opponent for 2 life ticks Speed on turn 3 without needing an attack. Solid in WB/BR; negative (-2 to -3 pp) in UB/BG."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C (WB/BR)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "06355d3f-a82d-4f12-a399-016a12824795",
@@ -7242,9 +8169,18 @@
         "gns_wr": 54.3,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "55.2% GIH (+0.9 pp IIH) as a premier Cycling {2} reanimation target for Back on Track and Broodheart Engine. Too slow to hardcast in fast games, but devastating when cheated into play to sweep opposing Pilots and 2-drops."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C+ (BA B- in BG)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "c9fb22b4-dc22-4291-91f2-89c07cee7569",
@@ -7316,9 +8252,18 @@
         "gns_wr": 53.7,
         "iwd": 6.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Black mythic (60.4% GIH / +6.7 pp IIH): a 5/5 Flying Trample that starts Speed and draws cards immediately on end step. Watch the mandatory life-loss clause when behind—high-agency, exciting mythic to keep."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "c1b6795a-1ac6-4edb-bcee-4db1f1fbe8ea",
@@ -7381,9 +8326,18 @@
         "gns_wr": 54.6,
         "iwd": 2.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strictly better Murder hitting uncrewed Vehicles at instant speed (57.2% GIH / +2.6 pp IIH). The sole caveat in paper Bo3 is Karsten's 1BB pip tax (~10 Black sources)—don't splash it lightly."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "c163a95e-9414-4b8c-b5a2-1e7674530404",
@@ -7453,9 +8407,18 @@
         "gns_wr": 53.4,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Textbook Mardu Speed closer (+1.3 pp WB, +0.9 pp BR): once Black removal clears Reach blockers, a 3/3 Flying Haste Lifelink swings races out of nowhere. Unplayable in BG."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "BA C"
+      }
     },
     {
       "oracle_id": "8696eae4-3dc9-4572-aab9-aa4f7e8f53af",
@@ -7519,9 +8482,18 @@
         "gns_wr": 53.5,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Dependable 5-mana instant removal (54.6% GIH / +1.1 pp IIH) whose 2 life gain stabilizes races and -6/-6 cleanly answers Indestructible Gods—just remember it misses 7-toughness Terrian."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "730d02c7-2f8a-47d3-99f0-e4ada7f6255c",
@@ -7589,9 +8561,18 @@
         "gns_wr": 53.0,
         "iwd": -2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst non-Vendetta Black uncommon (50.5% GIH / -2.5 pp IIH). A 4-mana 4/3 that demands 4 mana, 2 life, and a sacrifice just to recur is far too clunky for DFT's board stalls."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "8ba5af76-2485-4fd6-bd2e-fe90d1f2691c",
@@ -7659,9 +8640,18 @@
         "gns_wr": 55.1,
         "iwd": 2.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The ultimate Esper/BG Lego bridge (57.7% GIH / 57.8% OH): 2-mana 1/3 flying artifact creature that Surveils 2, ticks Speed, feeds Pactdoll/Affinity, and fills BG graveyards. Respect MN #148's magic-number cap—peaks at 3x (58.6%), dips at 4x."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "628cf9ab-8f8b-49b6-b761-2450088ad03b",
@@ -7726,9 +8716,18 @@
         "gns_wr": 54.6,
         "iwd": 0.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid 2-mana artifact creature (55.1% GIH) that fuels Esper Affinity/Pactdoll and Surveils late, though its fragile 3/1 body dies easily to DFT's abundant 1/1 tokens and Dynamite Diver."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "c3dc6b0e-8790-4bd3-b166-63b2dc77488f",
@@ -7793,9 +8792,18 @@
         "gns_wr": 53.3,
         "iwd": -2.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Symmetrical 4-damage trigger punishes YOU whenever you cast Lightning Strike, Road Rage, or instant Exhaust tricks on your opponent's turn (-2.0 pp IIH). Hard cut in Remaster and Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "C (BA B-)"
+      }
     },
     {
       "oracle_id": "cb3edb86-ddd5-461c-98b5-ffb4df437a39",
@@ -7862,9 +8870,18 @@
         "gns_wr": 53.0,
         "iwd": 5.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier 'Spell-First' Vehicle rare (58.3% GIH / +5.3 pp IIH): ETB refunds 4 ability mana to immediately fire off its Exhaust Blaze or power another Exhaust sink, leaving a 5/5+ beater behind."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "0d07eb9f-46f4-466d-acb6-609437c34f13",
@@ -7929,9 +8946,18 @@
         "gns_wr": 53.5,
         "iwd": -1.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format downgrade from LR's C (-1.8 pp IIH). Unlike Rimrock Knight, a 2-MV Flash Vehicle trick doesn't leave a real creature behind and fails to double-spell—only fringe playable in RW."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+ (RW C-)",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "1b122fbb-c2e1-42d1-bfc5-fcacacdfa0bc",
@@ -8001,9 +9027,18 @@
         "gns_wr": 53.2,
         "iwd": 6.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Best turn-1 Speed starter in the entire set (64.2% OH WR / +6.0 pp IIH). Menace forces early Speed ticks, and once Max Speed hits, a Double-Striking firebreather ends stalled games out of nowhere."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B (BA B+)"
+      }
     },
     {
       "oracle_id": "30bb01c1-9253-4251-80e7-fb8236b3d858",
@@ -8081,9 +9116,18 @@
         "gns_wr": 52.7,
         "iwd": 5.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Slightly below LR's A (58.5% GIH) because DFT's dense board stalls pressure planeswalkers, yet animating Vehicles with Haste, rummaging every turn, and creating 3/2 Vehicles makes her an ideal interactive mythic."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "a08580da-e5aa-424b-86bf-d4535f3480d1",
@@ -8151,9 +9195,18 @@
         "gns_wr": 52.1,
         "iwd": 1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Crew 3 makes the 6/3 Menace body clunky on board, yet 1-mana Cycling {R} quietly carries it to 53.5% GIH (+1.4 pp IIH)—cheap fuel for Marauding Mako, Scrounging Skyray, and Push the Limit."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C- (UR C)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "73ad7bcd-4ffc-442c-b6b5-d935b9ccaaaf",
@@ -8215,9 +9268,18 @@
         "gns_wr": 52.8,
         "iwd": -2.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Uncastable RRR mana cost in paper Bo3 two-color decks for zero turn-3 board impact (49.9% GIH / -2.9 pp IIH). Confirmed F; hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "38405a37-921a-49ab-a95b-28eb8c26474a",
@@ -8282,9 +9344,18 @@
         "gns_wr": 53.8,
         "iwd": -0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Unexciting at 4 mana, yet mandatory in DFT because Lightning Strike misses Green's fatties and uncrewed Vehicles. Watch the 7-toughness Terrian breakpoint—still solidly positive in BR/RW."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "0eb1d539-6301-46b0-903e-487eda34253f",
@@ -8354,9 +9425,18 @@
         "gns_wr": 50.1,
         "iwd": 1.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Too clunky for 5 mana (51.6% GIH / 47.6% OH) without a dense Esper/Izzet artifact graveyard shell. Fun Johnny rare in a full Set Cube, easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C- (BA C+)",
+        "lr_grade": "D (BA B-)"
+      }
     },
     {
       "oracle_id": "380d8d64-9aec-4656-b5b8-d336ebf803c8",
@@ -8432,9 +9512,18 @@
         "gns_wr": 53.2,
         "iwd": 8.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Co-#1 Red bomb (61.8% GIH / +8.6 pp IIH) and the poster child for DFT's A+ Exhaust design. A 2-drop that gives team Haste, grows to 3/3, and drops a 4/4 flying Dinosaur Dragon on turn 4 wins games solo."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "457e3218-b2ef-4280-931a-5320987b9657",
@@ -8507,9 +9596,18 @@
         "gns_wr": 53.2,
         "iwd": 1.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Haste + Flying lets it close games immediately without saddling, and 1/1 Pilots easily meet Saddle 3 for repeatable 2-damage pings. Slightly clunkier at 4RR in Bo3 than LR's B, but a real Sealed/Twobert finisher."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "5f9ef763-22aa-4d43-b084-ef02465b489c",
@@ -8577,9 +9675,18 @@
         "gns_wr": 53.2,
         "iwd": -0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly sharp meta-checker (54.9% OH WR): punishes DFT's 7 two-mana 3/1s and pairs with Grim Javelineer to kill X/3s. Remember the rules check—its death ping is fixed 1 damage, not power-scaled."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (BR/UR)",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "b4d970ed-f332-440c-8c2f-8a8a0191410b",
@@ -8650,9 +9757,18 @@
         "gns_wr": 54.3,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Functional 2-drop Speed starter (54.9% OH WR) that plays best in BR (+delta), though its 3/1 body trades down awkwardly into DFT's abundant 1/1 Pilot/Thopter tokens."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "817f3b8b-4399-4c28-9453-7f57df4a7360",
@@ -8721,9 +9837,18 @@
         "gns_wr": 53.7,
         "iwd": -0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "One of only two C/U Max Speed win-cons in the set alongside Risen Necroregent, and 3/4 Reach blocks well—yet its 52.9% global GIH proves you cannot play it without a dedicated BR Speed shell."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "e7d4e952-d7b9-489d-a9a7-c61d08bf17cc",
@@ -8792,9 +9917,18 @@
         "gns_wr": 52.5,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strongest in UR (+0.3 pp) and as a paper Bo3 sideboard hammer. Leaving your own Vehicles uncrewed lets you sweep opposing Pilots, 3/1s, and Mounts one-sidedly, with Cycling {2} as a safety valve."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C (UR C+ / SB B)",
+        "lr_grade": "SB B"
+      }
     },
     {
       "oracle_id": "3c2f87eb-b0f4-4578-b143-6fba313a82ec",
@@ -8854,9 +9988,18 @@
         "gns_wr": 51.0,
         "iwd": -5.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst Red rare in the set (45.6% GIH / -5.5 pp IIH). Six mana for zero stats and zero evasion is the textbook definition of win-more; hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "3b601721-90ca-45d3-9a3a-19c719799bfa",
@@ -8924,9 +10067,18 @@
         "gns_wr": 52.9,
         "iwd": -1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "3-mana 3/2 that asks you to sacrifice a creature or Vehicle just to Shatter at sorcery speed (-1.9 pp IIH). Vastly outclassed by Skycrash and Crash and Burn."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "86d67952-19b8-4bb8-b7d7-b2751e86591c",
@@ -8993,9 +10145,18 @@
         "gns_wr": 52.9,
         "iwd": 2.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean, fair aggressive Vehicle rare (55.6% GIH / +2.7 pp IIH). Auto-animating as a 4/2 Trample Haste on T3 bypasses Vehicle tempo loss, and its discard-recursion plays nicely in UR/BR."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "5f4939dc-6e87-47fa-8287-9da60d4b5db2",
@@ -9071,9 +10232,18 @@
         "gns_wr": 53.7,
         "iwd": -0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Sneakily solid 2-drop Mount (54.9% OH WR) that actually belongs in RW's repair package: Saddle 1 is effortless and Treasure generation smooths splashes and 4–5 drops in paper Bo3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (RW C)",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "237758f3-84b2-4e5b-a2c7-b28c893e2790",
@@ -9143,9 +10313,18 @@
         "gns_wr": 53.9,
         "iwd": -2.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Weakest of the Surveyor cycle (-2.4 pp IIH). A 3-mana 3/2 Trample trades down into every 2-drop and rarely survives long enough for its slow graveyard draw to matter."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "952300de-766e-4ceb-bd36-e0b721bebc17",
@@ -9214,9 +10393,18 @@
         "gns_wr": 54.0,
         "iwd": 3.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Red's #1 uncommon (57.5% GIH / 60.0% OH) and one of the few Red cards that shines across all 4 guilds. A 1-mana 2/1 pressures early, then its Exhaust rummage turns flood into gas and feeds UR/BR discard."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "6c5d8599-75ca-4479-a02b-1b257b7aea57",
@@ -9284,9 +10472,18 @@
         "gns_wr": 52.3,
         "iwd": 5.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Indestructible 2-drop Speed starter (57.9% GIH / +5.6 pp IIH) that makes 2-power attackers unblockable to guarantee Max Speed—and don't forget she can Crew Vehicles even before hitting Speed 4."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B- / B"
+      }
     },
     {
       "oracle_id": "cd45a29f-73bc-435c-9d50-09a4ecaa77be",
@@ -9365,9 +10562,18 @@
         "gns_wr": 53.0,
         "iwd": 8.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Co-#1 Red bomb (61.8% GIH / 65.4% OH!). Starts Speed and snowballs immediately with Goblin tokens—plus the killer rules edge: tap the fresh Goblin at combat start to Crew a Vehicle and bypass must-attack."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "A- / A"
+      }
     },
     {
       "oracle_id": "94868faf-9e88-4221-8db6-3ad10aa02da5",
@@ -9435,9 +10641,18 @@
         "gns_wr": 52.4,
         "iwd": -1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Do-nothing 2-mana enchantment that costs you early board presence in a format where Turns 1–2 demand real survival or engine setup (51.4% GIH). Only fringe UR rummage filler."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "D / D+"
+      }
     },
     {
       "oracle_id": "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
@@ -9501,9 +10716,18 @@
         "gns_wr": 54.0,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Overdrafted on price memory (ALSA 3.40, trailing Gunner by 1.3 pp) because 3 damage whiffs on Ketradon, Hazard, Pactdoll, and Gunner. Still an instant-speed glue staple that gains equity once Green is trimmed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "900b9409-9c16-414d-8674-2ea42c2415a1",
@@ -9573,9 +10797,18 @@
         "gns_wr": 50.8,
         "iwd": -0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Biggest Limited trap in Red: 50.6% GIH, -1.4 pp even inside UR, and gets WORSE in multiples (49.6% at 3x). Hard cut in Limited/Twobert—preserve strictly for Paper Pauper Cycle Storm / Snake Umbra combos."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "F (Pauper T2)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "e349be42-5f14-44a9-9608-281985c10e2d",
@@ -9644,9 +10877,18 @@
         "gns_wr": 52.0,
         "iwd": 4.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The single most important card for fixing UR Izzet: jumps from 52.9% at 1x to 57.5% at 3x (+1.3 pp UR, -2.3 to -4.0 elsewhere). Buff to 3x U in Remaster and 2x in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "BA B (D off-plan)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "4d92f48d-c851-4b71-b7fa-916459928d59",
@@ -9712,9 +10954,18 @@
         "gns_wr": 53.6,
         "iwd": 1.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Reliable 3-mana removal (55.2% GIH) that also ticks Speed if sacrificed early—hits the crucial 4-toughness breakpoint Lightning Strike misses. Exclude from multi-set Jumpstart due to Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "1acb289f-fb7f-4d83-aaef-4e7b9462c593",
@@ -9779,9 +11030,18 @@
         "gns_wr": 54.0,
         "iwd": -2.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Big drop from LR's C+ (51.5% GIH / -2.4 pp IIH). A 3-mana 2/3 that requires 3 more mana to Exhaust into a one-turn Double Strike threat gets blown out by instant removal and outsized by Green."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "22196948-9f30-4fcd-b43b-c7f81a0f4f36",
@@ -9843,9 +11103,18 @@
         "gns_wr": 53.7,
         "iwd": -2.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed trap (-2.4 pp IIH, negative in every single color pair) and a clear v1.0 Blueprint mistake. Sorcery-clunky mana-sink pump gets wrecked by Bounce Off and Grim Bauble; hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "594132ac-32a7-41d5-b7f0-3692bbed7f6f",
@@ -9911,9 +11180,18 @@
         "gns_wr": 53.7,
         "iwd": -1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "2/1 Haste gets blanked immediately by 1/1 tokens and Deathtouchers, and its 4-mana Exhaust comes online too slowly to beat Green's 4-drops (-1.4 pp IIH). Cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "62e54c6d-d775-4597-bd4d-dc38460b33ec",
@@ -9977,9 +11255,18 @@
         "gns_wr": 49.5,
         "iwd": 4.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Biggest Red flip from LR's F (+4.9 pp IIH). Unplayable in generic aggro, but MN #148 proved 2x Push + 4 high-impact Cycling Vehicles/Mounts turns UR/BR into a legitimate one-shot Haste combo deck."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "BA B- (F off-plan)",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "367420cb-e77b-4d0c-9a83-0deee28f6d36",
@@ -10044,9 +11331,18 @@
         "gns_wr": 51.9,
         "iwd": -2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "4-mana 3/3 that requires surviving, crewing/saddling on your main phase, and still loses to Green's 4/4s (49.3% GIH / -2.5 pp IIH). Easy hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "BA C"
+      }
     },
     {
       "oracle_id": "da052082-b440-4abb-9c69-05d4d13e5fd2",
@@ -10111,9 +11407,18 @@
         "gns_wr": 54.2,
         "iwd": 1.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Red's cleanest 1-MV interaction (56.0% GIH), scaling to 4–5 damage once Mounts/Vehicles stick and pairing smoothly with T3 Starting Column. Buffing it to 3x U is essential to lift RW Boros."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "2343ebff-edf4-4132-ad9e-7800f8014072",
@@ -10180,9 +11485,18 @@
         "gns_wr": 53.5,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Better than its raw 54.5% GIH looks in paper Bo3: instant-speed Shatter punishes opponents after they tap creatures to Crew, and Cycling {R} makes it a free maindeck UR/RW role-player."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "7d347d59-0cd5-4207-86cb-5d6244c7c70a",
@@ -10249,9 +11563,18 @@
         "gns_wr": 52.5,
         "iwd": -2.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Wildest MN #148 paradox in DFT: posts 56.5% WR ONLY as your sole Vehicle/Mount, then crashes to 49.9% GIH (-2.6 pp IIH) in RW Vehicle decks because it bricks hands. Downgrade sharply from LR's B."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C (F in Vehicle Piles)",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "d9b6656d-d71f-4359-bf6f-b76089741e29",
@@ -10320,9 +11643,18 @@
         "gns_wr": 53.7,
         "iwd": 2.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clear #1 Red common and a massive flip from LR's C-. In DFT's 9-turn marathon, a 4/5 Reach body blanks flyers while free rummaging wins top-deck wars—just respect MN #148's 2x cap so curves don't clog."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "D+ / C-"
+      }
     },
     {
       "oracle_id": "b24d95fa-3cf7-495e-9082-11f8db151906",
@@ -10387,9 +11719,18 @@
         "gns_wr": 54.0,
         "iwd": -0.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "4/1 vanilla trades up and crews Crew 3+ solo, posting a sneaky 54.7% OH WR on the play, but dies to every 1/1 token and Dynamite Diver. Niche UR/RG filler; easy skip in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "b4d19e3a-c2f8-4503-bcfa-1b46bde972e5",
@@ -10457,9 +11798,18 @@
         "gns_wr": 55.1,
         "iwd": 4.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Exhaust/self-mill rare (59.1% GIH / 60.4% OH / +4.1 pp IIH). Trades aggressively or mills into yard, then returns untapped for free every time you activate an Exhaust ability."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A- (BA)",
+        "lr_grade": "A- (BA)"
+      }
     },
     {
       "oracle_id": "1ad5766b-9ae3-437b-bd91-c4c988a8b095",
@@ -10529,9 +11879,18 @@
         "gns_wr": 54.3,
         "iwd": 10.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Groan-test rare bomb (64.3% GIH / +10.0 pp IIH): an uncounterable Cycling {2}{G} combat blowout (+2/+2 counters, Trample, Indestructible) stapled to a 5-mana 8/8 Trample that BG also reanimates. Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "caeb4ec1-a8ba-4ac4-ad32-edbc671e5a39",
@@ -10597,9 +11956,18 @@
         "gns_wr": 53.8,
         "iwd": -3.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed worst Green common (50.8% GIH / -3.0 pp IIH) and a clear v1.0 Blueprint/Jumpstart error: completely outclassed by 4-mana Hazard of the Dunes. Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "eb50b5f2-4840-4f90-9c85-40fc581be9c7",
@@ -10672,9 +12040,18 @@
         "gns_wr": 55.7,
         "iwd": 2.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Green's #1 uncommon value closer (58.4% GIH / +2.7 pp IIH). 'Green Grave Titan' puts 8/8 across two bodies immediately on T6, then snowballs board stalls via Saddle 5—clean, fair top-end that rewards ramping."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B / B+"
+      }
     },
     {
       "oracle_id": "19a0d191-64c0-4e8a-8cb0-bf680cc681bb",
@@ -10740,9 +12117,18 @@
         "gns_wr": 56.4,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's D+ (56.3% GIH): a 2-mana 2/2 with a repeatable {4}{G} permanent-finder sink is tailor-made for DFT's 9-turn marathons, especially in GW where White lacks late mana sinks."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "58a17110-b2a7-4dbc-bba5-5ed3728ad261",
@@ -10804,9 +12190,18 @@
         "gns_wr": 55.7,
         "iwd": 0.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Sleeper combat closer (55.8% GIH) that posts GW's #1 common delta (+1.7 pp GW!)—+4/+4 Trample punishes chump blocks and closes board stalls out of nowhere."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C+ (GW B-)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "5e316864-d55c-496f-8f46-773567896864",
@@ -10871,9 +12266,18 @@
         "gns_wr": 55.5,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Hits 44% of commons and 51% of uncommons in DFT (55.1% GIH)—legitimate maindeck 1-of in paper Draft/Sealed and a mandatory Bo3 sideboard hammer vs. WU/UB (watch dead draws in BG mirrors)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C (SB B+)",
+        "lr_grade": "D+ / C-"
+      }
     },
     {
       "oracle_id": "561af57d-d43d-4d98-9ef6-18a0843f22ae",
@@ -10944,9 +12348,18 @@
         "gns_wr": 55.4,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Versatile 1-mana modal instant (55.6% GIH) that either blanks removal/wins combat with Hexproof+Indestructible or flashes in a 1/1 Pilot to crew Vehicles and ambush 3/1s."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "5fa7cf3a-2a4d-4dd7-890b-49c497570b16",
@@ -11014,9 +12427,18 @@
         "gns_wr": 55.4,
         "iwd": 3.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite turn-1 Mount rare (58.4% GIH / 63.8% OH WR! / +3.0 pp IIH) that grows on Saddle 1 and doubles as repeatable artifact destruction in DFT's 41-Vehicle format."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "3f21c1c6-7992-4036-ad3e-b599153e54fe",
@@ -11082,9 +12504,18 @@
         "gns_wr": 56.2,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format upgrade from LR's C- (57.3% GIH / +1.1 pp IIH; +1.6 pp BG/RG). Mills 4, replaces itself immediately, and gains relentless incremental life off Pothole Mole, Molt Tender, and Earthrumbler."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (BA B+ in BG)",
+        "lr_grade": "C- (BA C+)"
+      }
     },
     {
       "oracle_id": "ba5982a9-e8c1-4e7c-9a73-c4caad0f7336",
@@ -11148,9 +12579,18 @@
         "gns_wr": 54.9,
         "iwd": 0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid 5-mana 7/6 Vigilance Trample Vehicle (55.7% GIH / +0.8 pp IIH) that bypasses Crew by exiling 1 graveyard card—creating a sneaky lifegain engine alongside Dredger's Insight."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C (BA B-)"
+      }
     },
     {
       "oracle_id": "4b62f9fe-e3f4-4a21-aa6b-4dbd411d0c44",
@@ -11215,9 +12655,18 @@
         "gns_wr": 55.3,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core Exhaust multiplier (55.4% GIH) that resets Exhaust abilities once per turn—surprisingly strongest in GW (+delta) where White lacks mana sinks and protects it, mediocre if it's your lone Exhaust card."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+ (BA B)",
+        "lr_grade": "B-"
+      }
     },
     {
       "oracle_id": "1e0b9767-8e51-4021-a8fb-22259e2f5347",
@@ -11285,9 +12734,18 @@
         "gns_wr": 55.9,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean 4-mana Flash 4/2 trick/threat (56.6% GIH / +0.7 pp IIH) that ambushes attackers with +2/+2 on another creature or Vehicle and leaves 4 power behind to crew or pressure."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "1a9bfe76-6c74-4393-b04e-461422a29ddb",
@@ -11358,9 +12816,18 @@
         "gns_wr": 56.4,
         "iwd": 1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite context-shifting uncommon (57.9% GIH; +2.0 pp GW, +1.8 pp RG) that tutors vanilla creatures from library OR graveyard—rebuying murdered Terrian, World Tyrant or Jibbirik Omnivore while blocking flyers with 2/4 Reach. Cap at 1x U in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+ (BA)",
+        "lr_grade": "BA B"
+      }
     },
     {
       "oracle_id": "2d8aa053-289d-40d9-baa7-9bd1c5b8e957",
@@ -11425,9 +12892,18 @@
         "gns_wr": 55.6,
         "iwd": 2.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Green 2-drop Exhaust threat (58.2% GIH / 58.7% OH / +2.6 pp IIH). Pressures early, threatens an instant-speed 5/5 Trample ambush on T4, and hands Trample to fatties late. Textbook Jumpstart Exhaust donor."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B-"
+      }
     },
     {
       "oracle_id": "799664fc-279c-40c1-8e40-44a68c38801b",
@@ -11493,9 +12969,18 @@
         "gns_wr": 56.1,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pushed 4-mana 4/4 Reach Trample common (57.0% GIH / +0.9 pp IIH) that bricks flyers, outclasses 5-mana Alacrian Jaguar for a mana less, and Exhausts into a 7/7 late. Hard 2x cap in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "9cda6cb8-c254-413a-babd-0e24e7b89cc4",
@@ -11557,9 +13042,18 @@
         "gns_wr": 56.5,
         "iwd": -1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's D+/C- (55.3% GIH / 57.0% OH; +0.7 pp RG): a clean 2-mana 3/2 vanilla that crews Crew 3 solo, pressures early, and gets tutored/rebought by Fang-Druid Summoner. Cap at 2x in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "D+ / C-"
+      }
     },
     {
       "oracle_id": "970f26d4-c916-444a-a2d2-4c1f5bb5556b",
@@ -11628,9 +13122,18 @@
         "gns_wr": 55.7,
         "iwd": -1.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Below-rate Green 3-drop filler (53.9% GIH / -1.8 pp IIH). Green has zero Speed deck and far better 3-drops (Pothole Mole, Veloheart Bike, Elvish Refueler)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "7e60a641-1f2d-45ff-b3f2-d389be938b22",
@@ -11698,9 +13201,18 @@
         "gns_wr": 53.8,
         "iwd": 11.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Biggest rare flip from LR's B and #1 statistical card in the set (65.4% GIH / 70.0% OH WR! / +11.5 pp IIH). Turn-3 monocolor ramp Vehicle that scales power with lands and ramps again on attack—Hard Cut (0x) in Remaster/Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "a04696c4-4138-47e2-8da4-81d61748519f",
@@ -11768,9 +13280,18 @@
         "gns_wr": 53.8,
         "iwd": 8.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Massive mythic flip from LR's C/C+ (62.7% GIH / +8.9 pp IIH): turns every 1/1 token into a 6/6 Ooze and spawns 6/6s whenever opponents cast off-turn instants (note: shrinks 8/8 Rex or 9/7 Terrian). Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "A",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "5d957045-acb2-4546-8c19-71511fd497ef",
@@ -11839,9 +13360,18 @@
         "gns_wr": 56.2,
         "iwd": 1.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Massive post-format flip from LR's D+ (57.5% GIH / +1.3 pp IIH). Stabilizes races for 4 life, blanks flyers with 6/6 Reach, and cycles for {2} into Back on Track reanimation. Hard 2x cap in Remaster/Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "9a39ca64-e1a9-42ef-8efd-6aa3edde3d93",
@@ -11911,9 +13441,18 @@
         "gns_wr": 56.3,
         "iwd": 1.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Quietly busted 1-drop (57.5% GIH / 61.6% OH WR!) that still wheeled early. Self-mills to feed BG Graveyard and exiles graveyard cards for any-color mana to power DFT's 3-color Temur/Sultai/Abzan splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "a9e3e8b0-4276-419d-9326-be56af3c41be",
@@ -11979,9 +13518,18 @@
         "gns_wr": 54.5,
         "iwd": 0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "54.6% GIH strictly as a BG self-mill payoff (unplayable outside BG and merely replacement-level even there). Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C (D off-plan)",
+        "lr_grade": "D (BA C)"
+      }
     },
     {
       "oracle_id": "b01649b8-b0b5-4cf6-aea7-291f3407859e",
@@ -12049,9 +13597,18 @@
         "gns_wr": 52.8,
         "iwd": 0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Fragile 4-mana 1/2 Elvish Piper (53.2% GIH) that dies to every removal spell before untapping. Fun Timmy rare in a faithful Set Cube, easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "a5492d28-b1bf-408d-a048-8f200158d6b1",
@@ -12118,9 +13675,18 @@
         "gns_wr": 55.3,
         "iwd": 0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Efficient 1-mana modal sorcery (55.4% GIH): either fights with Green's superior bodies or blows out 6-mana Detention Chariot / Vehicles for a single mana."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "0ffe9c8b-e0cb-4a29-bc14-649dbec5d1f3",
@@ -12188,9 +13754,18 @@
         "gns_wr": 49.8,
         "iwd": -6.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Unplayable Speed ramp enchantment (43.7% GIH / -6.1 pp IIH / 8.7% GP) in a color that neither wants Speed nor needs slow 5-mana ramp. Hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "8a8bc537-b69f-441d-a10e-d7f17f2f75bb",
@@ -12257,9 +13832,18 @@
         "gns_wr": 56.6,
         "iwd": 0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Green's premier 3-drop glue common (56.7% GIH / 57.3% OH; +1.3 pp BG): mills 3, buys back any land (including Roads lands or Gainlands) to fix paper Bo3 land drops, and blocks cleanly as a 2/3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "83a76601-ef59-4888-af70-5088dd1f504c",
@@ -12321,9 +13905,18 @@
         "gns_wr": 55.6,
         "iwd": 2.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pure above-rate 3-mana 5/4 beater (57.7% GIH / 59.1% OH / +2.1 pp IIH) that also casually buffs Migrating Ketradon and Terrian. Fair, high-floor monocolor rare."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "8eeb83b4-dca1-497e-a6b7-0485807aeef3",
@@ -12387,9 +13980,18 @@
         "gns_wr": 55.2,
         "iwd": -1.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Slow 3-mana attrition refill (53.9% GIH / -1.3 pp IIH / 49.9% OH WR) that returns up to 4 types in grindy BG/GW mirrors but rots in opening hands. Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C- (BA C+)",
+        "lr_grade": "D+ (BA C+)"
+      }
     },
     {
       "oracle_id": "2b1bec38-5aaf-4ca0-9a04-fb4367c59c1e",
@@ -12454,9 +14056,18 @@
         "gns_wr": 55.8,
         "iwd": 1.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier Green instant bite removal (57.4% GIH / +1.6 pp IIH) that drops to {G} with a Mount or Vehicle on board—watch out for Howler's Heavy (-3/-0) cycling blowouts in Blue matchups."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "53a59ba9-f4e9-460b-928a-ce6d7ae883f7",
@@ -12522,9 +14133,18 @@
         "gns_wr": 54.7,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "54.6% GIH overall, but posts a crisp +0.8 pp delta in GW Mounts where Flash untap + +1/+2 Reach ambushes flyers and protects saddled attackers. Skip in BG/GU."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C- (GW C+)",
+        "lr_grade": "D / D+"
+      }
     },
     {
       "oracle_id": "7b860806-0118-40f8-861b-225a7c1cf151",
@@ -12596,9 +14216,18 @@
         "gns_wr": 56.1,
         "iwd": 2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The undisputed #1 common in Aetherdrift (58.6% GIH / 59.8% OH / +2.5 pp IIH; 61.7% at 4x!). Forces opponents to spend 3-MV removal on a 1-drop, and killing it in response to Exhaust still leaves the 3/3 Elephant. Hard 2x cap in Remaster/Twobert to rein in Green."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "856245a6-c697-4f03-90be-77d8eb2d274e",
@@ -12663,9 +14292,18 @@
         "gns_wr": 55.7,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Huge flip from LR's D (56.7% GIH / +1.0 pp IIH). Hits DFT's magic 7-toughness breakpoint—dodging both Crash and Burn (6 dmg) and Syphon Fuel (-6/-6) while outsizing 6/6 Ketradons—and recurs via Fang-Druid Summoner. Watch the 2GGG Karsten pip tax."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "D+ (BA C+)"
+      }
     },
     {
       "oracle_id": "899007b5-6a07-4491-9104-bb537106b07d",
@@ -12730,9 +14368,18 @@
         "gns_wr": 54.4,
         "iwd": 2.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Slightly below LR's A/A- (57.3% GIH / +2.9 pp IIH) because Crew 3 asks for bodies, yet handing +1/+1 counters (or three +1/+1 counters on MV 5+) to every entering creature, Vehicle, AND token snowballs hard. Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "A- / A"
+      }
     },
     {
       "oracle_id": "fa123b21-518a-4f1d-9629-c44576d45f21",
@@ -12800,9 +14447,18 @@
         "gns_wr": 55.3,
         "iwd": 0.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Ranked #6 common among top 17Lands players (55.6% GIH / 55.9% OH): ETB 2 life + any-color mana + Crew 2 4/2 body is the backbone of 3-color Temur/Sultai/Abzan Green piles."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+ (B- Skilled)",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "2fac62be-dcbe-409f-a362-f0e519ec14a9",
@@ -12868,9 +14524,18 @@
         "gns_wr": 56.1,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core 2-mana Deathtouch Mount (56.0% GIH / 56.7% OH) that trades up with fatties on defense, attacks as a 2/4 when saddled, and discounts Run Over to {G}. Textbook Jumpstart Mounts donor."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
@@ -12942,9 +14607,18 @@
         "gns_wr": 55.6,
         "iwd": 2.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "2-mana 3/3 Reach (57.6% GIH / +2.0 pp IIH) that bricks early flyers and doubles as an uncounterable Cycling {X}{G}{G} Disenchant late—watch the GG Karsten pip tax."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "405c4a7b-dbb3-48a1-9205-7dbe6e2ad363",
@@ -13021,9 +14695,18 @@
         "gns_wr": 54.8,
         "iwd": 3.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier BG graveyard finisher (58.3% GIH / +3.6 pp IIH). Routinely drops 4–6 Insect tokens in self-mill/cycling shells and punishes non-exile sweepers (like Spectacular Pileup) with lethal death-ping drains."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A- (BA)",
+        "lr_grade": "BA A-"
+      }
     },
     {
       "oracle_id": "0ca1f76d-ae77-490a-8b32-d30ad33afc2d",
@@ -13089,9 +14772,18 @@
         "gns_wr": 53.5,
         "iwd": 0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed weak BR signpost (53.7% GIH / +0.1 pp IIH) with severe internal friction: Crew 3 pushes you toward 3-power creatures that cannot even be targeted by its 'power <=2' unblockable/Lifelink ability."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "48296cc0-0141-47c6-9ec8-ada6171fee6f",
@@ -13160,9 +14852,18 @@
         "gns_wr": 54.4,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Notable drop from LR's B (53.7% GIH / -0.7 pp IIH). Solid 3/3 body that curves smoothly with Rocketeer Boostbuggy, but remember the rules trap: its {2} Exhaust discount does NOT reduce its own 6-mana Exhaust."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "cec10abd-2a2d-4d89-9ecc-ea50c2ac1538",
@@ -13232,9 +14933,18 @@
         "gns_wr": 51.6,
         "iwd": 2.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Classic P1P1 trap (54.1% GIH / +2.5 pp IIH): individually strong because it loots on ANY attack without crewing, yet UR fails if you take enablers before locking ~3x Marauding Mako / Scrounging Skyray first."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA B- (P1P1 Trap)",
+        "lr_grade": "C+ / B-"
+      }
     },
     {
       "oracle_id": "0c7019a7-3cca-481a-9af0-abedb89c15ad",
@@ -13306,9 +15016,18 @@
         "gns_wr": 53.8,
         "iwd": 6.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "60.6% GIH (+6.8 pp IIH) 4/4 First Strike Trample that tutors two MV <=1 cards (Stampeding Scurryfoot, Molt Tender, Nesting Bot, Defend the Rider) straight to hand. Watch GGWW Karsten pips; Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
@@ -13377,9 +15096,18 @@
         "gns_wr": 52.8,
         "iwd": 5.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean 3-mana instant dealing 5 damage plus looting (58.2% GIH / +5.4 pp IIH). Hits the crucial 5-toughness breakpoint and triggers UR discard payoffs at instant speed—just remember it's an enabler, not a win-con payoff."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "1b759831-abe8-4996-a897-3c6d6d30a1c7",
@@ -13446,9 +15174,18 @@
         "gns_wr": 55.2,
         "iwd": 1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Major post-format upgrade from LR's C- (56.8% GIH / +1.7 pp IIH). In DFT's 9-turn marathon, free upkeep Surveil 1 plus repeatable sorcery-speed creature/Vehicle reanimation turns cycled Broodwagons and Ketradons into inevitability."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C-"
+      }
     },
     {
       "oracle_id": "46c99d67-8307-4af0-afd0-377714806614",
@@ -13521,9 +15258,18 @@
         "gns_wr": 50.6,
         "iwd": 8.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier UR Discard rare (58.8% GIH / 59.4% OH / +8.2 pp IIH). Hard-to-kill 5/4 with Ward {2} + Pay 2 life that turns every cycle or loot into +2/+0 combat blowouts and repeatable card draw."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "a9d60d80-bcef-45e0-8ded-d70bd3c2780f",
@@ -13595,9 +15341,18 @@
         "gns_wr": 54.6,
         "iwd": 3.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strong GW Mounts/counters tutor (57.9% GIH / +3.3 pp IIH). Always replaces itself with your best Mount or Vehicle (curving cleanly with Lagorin or Detention Chariot) while doubling +1/+1 counters."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B+ / A-"
+      }
     },
     {
       "oracle_id": "65d8b481-ebe9-4029-98a8-dd4693340bff",
@@ -13675,9 +15430,18 @@
         "gns_wr": 52.3,
         "iwd": 2.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Legitimately strong RW signpost (54.4% GIH / 56.4% OH / +2.1 pp IIH) dragged down solely by retail RW's shallow common pool. Scry 2 on a 2-drop that prints 1/1 Pilots on Mount/Vehicle ETBs shines once RW is repaired."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "B- (Held Back by RW)",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "f7467fce-61e4-401a-8a3d-b0a2bc347088",
@@ -13745,9 +15509,18 @@
         "gns_wr": 51.0,
         "iwd": -0.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's B- -> worst gold signpost in Aetherdrift (50.4% GIH / -0.6 pp IIH / 48.3% OH). Strictly worse than Felidar Savior because being a Vehicle means it bricks empty boards. Hard Cut (0x) in Remaster/Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "B-"
+      }
     },
     {
       "oracle_id": "2cdbaa4e-8907-49dc-9fa9-0df70db3bf23",
@@ -13819,9 +15592,18 @@
         "gns_wr": 52.1,
         "iwd": 3.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Weakest of the 5 CCDD Gearhulks (55.5% GIH / +3.4 pp IIH / 52.4% OH), yet still a strong 5/4 Menace Deathtouch double-block punisher with temporary Haste reanimation. Fair mythic to keep."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "2b15d571-2f90-44f7-9153-20ed51253045",
@@ -13888,9 +15670,18 @@
         "gns_wr": 53.6,
         "iwd": 7.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "'Siege Beetle' (61.4% GIH / 60.4% OH / +7.9 pp IIH): an immediate 6-point life swing on ETB attached to a Crew 2 6/6 Trample Vehicle. Textbook 'Spell-First' Vehicle bomb that fits every BG deck."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "b32649cb-bf5c-45fa-86f0-8bf4e8555f06",
@@ -13957,9 +15748,18 @@
         "gns_wr": 53.4,
         "iwd": 0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Playable WB reanimation Vehicle (54.1% GIH / +0.8 pp IIH) that buys back Pactdoll Terror or Nesting Bot while leaving a 3/3 Crew 2 artifact—rules check: X does NOT scale the Vehicle's 3/3 stats."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C- / C"
+      }
     },
     {
       "oracle_id": "2f4d7988-3f5b-45d7-9838-02897d7180be",
@@ -14036,9 +15836,18 @@
         "gns_wr": 53.7,
         "iwd": 5.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Engine behind WB Orzhov's late-format rise to #1 win rate (59.3% GIH / +5.6 pp IIH). Puts 3/4 across two bodies, starts Speed, and turns every board trade into a one-sided Blood Artist drain clock at Max Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "c844cc98-b8b9-447d-92ee-64f4a4906e7c",
@@ -14106,9 +15915,18 @@
         "gns_wr": 51.5,
         "iwd": 4.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strong asymmetric blink-sweeper (55.8% GIH / +4.3 pp IIH) that suffers an archetype mismatch in RW aggro—play it as a GW/RG/control splash instead, and remember uncrewed Vehicles survive the 4 damage."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "B (Splash)",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "8b9734c1-7185-40f6-8582-9f87109e3a09",
@@ -14180,9 +15998,18 @@
         "gns_wr": 52.4,
         "iwd": 7.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier BR Speed bomb (59.5% GIH / +7.1 pp IIH). A 4-mana 4/5 that pings on any attack to tick Speed through blockers, then turns Max Speed into a one-sided Torbran damage amp."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "6a6cdb3e-c850-4b3c-bf4b-c53dd4eaf56e",
@@ -14254,9 +16081,18 @@
         "gns_wr": 51.1,
         "iwd": 4.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid UR Pirate/Vehicle payoff (55.5% GIH / +4.4 pp IIH). Baseline 3/3 Haste that gives Vehicles Haste, and attacking with both a Pirate and a Vehicle draws 3 / discards 2 to supercharge Mako and Skyray."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "d185ad9f-c7fc-41f0-b852-4fe2cde0a8ae",
@@ -14327,9 +16163,18 @@
         "gns_wr": 53.9,
         "iwd": 6.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "#1 BR Rakdos signpost (59.8% GIH / 61.4% OH / +6.0 pp IIH). Never splashed, so every opened copy flows straight to the BR seat—ETB 1-damage drain immediately sets Speed 0 -> 2 on turn 2 (ignoring blockers) or flips 3 -> 4 late."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "f8103865-5086-4f16-a35a-a56acdab1547",
@@ -14398,9 +16243,18 @@
         "gns_wr": 51.1,
         "iwd": 5.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier WU artifact toolbox Vehicle (56.8% GIH / +5.7 pp IIH). Tutors any MV <=2 artifact straight onto the battlefield—putting Mendicant Core or Riverchurn Monument directly into play, or grabbing a 2-power artifact creature to crew immediately."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "7e074b14-0ec8-439b-9b83-5f7c1a904384",
@@ -14474,9 +16328,18 @@
         "gns_wr": 52.1,
         "iwd": 7.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier UB Esper artifact closer (59.8% GIH / +7.7 pp IIH) and even splashable in WU/WB control. Drops two 1/1 flying Thopter artifacts (triggering Pactdoll Terror twice) and drains like Gray Merchant to end stalled games on the spot."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "47944bf1-b954-4143-b479-45c10071e35a",
@@ -14540,9 +16403,18 @@
         "gns_wr": 51.5,
         "iwd": 1.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Playable UB tempo Vehicle (53.1% GIH / +1.6 pp IIH) whose attack trigger works without crewing to grant Deathtouch + pseudo-Vigilance, but carries zero artifact synergy for UB's true Esper-drain plan."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "de41ad94-b9d7-4c2b-bfa6-394d18737228",
@@ -14617,9 +16489,18 @@
         "gns_wr": 47.4,
         "iwd": -0.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed unplayable Limited trap (46.8% GIH / 8.8% GP). WB Limited simply lacks the exile density to reliably reach 7 exiled cards. Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "45682055-d02a-450c-a41d-aa67162ff015",
@@ -14689,9 +16570,18 @@
         "gns_wr": 50.3,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Underperforming RW Vehicle/Mount rare (51.2% GIH / +0.9 pp IIH) dragged down by retail RW's shallow pool. Auto-saddling Mounts and auto-animating Vehicles with Haste plays much better once RW is repaired."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C (BA C+)",
+        "lr_grade": "B (BA B+)"
+      }
     },
     {
       "oracle_id": "f7b6f5d4-b122-4ab4-a2c2-449ac781359a",
@@ -14764,9 +16654,18 @@
         "gns_wr": 55.0,
         "iwd": 0.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core GW Mounts signpost (55.4% GIH / 58.6% OH WR). Effortless Saddle 1 lets it swing on T3 as a growing 2/2 Flyer while pumping a second Mount or Vehicle—cap at <=2x in Remaster due to Legendary supertype."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "68c7e459-0932-4644-a3c0-9a1eae1db7a3",
@@ -14849,9 +16748,18 @@
         "gns_wr": 51.8,
         "iwd": 12.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Absurd Temur Exhaust mythic (64.1% GIH / +12.2 pp IIH). Play as a 6-drop in GU splashing Red to immediately fire off Ancestral Recall (draw 3) with Haste, then Bolt or Lotus on untap. Prime Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "B+ / A-"
+      }
     },
     {
       "oracle_id": "b20d74a4-0e08-4779-972a-499f1a2be15a",
@@ -14923,9 +16831,18 @@
         "gns_wr": 51.3,
         "iwd": 5.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Strong WU artifact scaling engine (56.3% GIH / +5.0 pp IIH) that can be tutored straight into play by Guidelight Pathmaker and copies cast artifacts for {1} at Max Speed."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "A- / A"
+      }
     },
     {
       "oracle_id": "2b8c2882-dbca-466a-a0af-dd1d65edfe7c",
@@ -14995,9 +16912,18 @@
         "gns_wr": 50.7,
         "iwd": 0.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clunky 3-color Sultai graveyard mythic (51.0% GIH / 46.1% OH WR). Requires too much mana and graveyard setup for a fragile X-spell—even with the cute Trample + Deathtouch copy fork. Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "aff0740f-51d5-41c7-ac13-97c298cfd743",
@@ -15071,9 +16997,18 @@
         "gns_wr": 50.3,
         "iwd": 8.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "High-ceiling UB CCDD mythic (58.7% GIH / +8.4 pp IIH). 4/4 Lifelink Ward {1} stabilizes races immediately while Vendilion Cliquing the opponent's best bomb away—docked slightly by strict UUBB pips. Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "c4c6083a-b0b5-4c6b-9f11-9f4fe38417c2",
@@ -15143,9 +17078,18 @@
         "gns_wr": 52.5,
         "iwd": 8.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Groan-test Overrun mythic (60.9% GIH / +8.4 pp IIH): ends stalled games on entry with +2/+2 Vigilance Menace to the team or leaves a colossal 7/7 wall behind. Held in check only by 2RRGG pips; Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "49d149d6-de94-48cf-974b-6bb4a37ce77c",
@@ -15220,9 +17164,18 @@
         "gns_wr": 54.7,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid GU Exhaust anchor (54.9% GIH): a 3/5 Vigilance Crew 1 wall that stabilizes the ground while generating 1/1 flying Thopter artifact tokens off every Exhaust activation."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "582c7e54-d64c-4ffb-ae5f-d2752b3ed10b",
@@ -15297,9 +17250,18 @@
         "gns_wr": 53.9,
         "iwd": 0.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Downgraded from LR's B (54.3% GIH / +0.3 pp IIH): a solid 2/3 Vigilance mana dork for Exhaust abilities, NOT a P1P1 bomb (take Stampeding Scurryfoot or Ride's End over it). Its 12-mana Exhaust is flavor text."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "f3838ff1-5403-4f3f-8531-36029c13fcfc",
@@ -15372,9 +17334,18 @@
         "gns_wr": 48.1,
         "iwd": 15.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Highest IIH jump among all non-God cards (63.0% GIH / +15.0 pp IIH!). Teferi-tucks a threat 3rd from top, stabilizes immediately as a 2/5 Double Strike Prowess wall, and is tutorable via Transit Mage. Top-Shave Watchlist."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "A"
+      }
     },
     {
       "oracle_id": "2219e636-74d0-4f82-8704-e6d66c5f7f09",
@@ -15450,9 +17421,18 @@
         "gns_wr": 54.9,
         "iwd": 1.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Punishing turn-2 RG Vehicle (56.4% GIH / 60.0% OH WR): Exhaust {3} turns it permanently into a 4/3 Treasure-maker that bypasses future Crew costs—and curves cleanly into Boom Scholar on T3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "07e15387-f346-4fa0-b556-d1c52d4acc07",
@@ -15525,9 +17505,18 @@
         "gns_wr": 52.5,
         "iwd": 15.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Uncontested #1 groan-test bomb in Aetherdrift (68.0% GIH / 67.7% OH / +15.4 pp IIH). Zero counters is even (blocks immediately on T5 as a 6/6 Indestructible Reach), draws 2 on odd turns, and swings as an 8/8 Trampler. Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A+",
+        "lr_grade": "A / A+"
+      }
     },
     {
       "oracle_id": "ee89c719-5ae8-4316-bfd0-cfe3684b5859",
@@ -15602,9 +17591,18 @@
         "gns_wr": 52.4,
         "iwd": 3.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid 3-color Naya finisher (56.2% GIH / +3.8 pp IIH) strictly as a Green-base splash. First Strike combat damage ticks Speed mid-combat before regular damage; do not warp RW aggro mana for it."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (Splash)",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "3b9bc41a-a43f-4be7-9452-f61f5ad5b482",
@@ -15675,9 +17673,18 @@
         "gns_wr": 53.5,
         "iwd": 6.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Huge upgrade from LR's B-/B (60.3% GIH / +6.8 pp IIH). Always-playable 2-mana 2/3 in GU that turns late-game ramp mana into a surprise team Overrun (setting all creatures' base P/T to Sita's power)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B- / B"
+      }
     },
     {
       "oracle_id": "5da8b86a-a7be-4fb5-9a45-a47d5cb4b372",
@@ -15751,9 +17758,18 @@
         "gns_wr": 54.8,
         "iwd": 4.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier GU Simic signpost (59.2% GIH / 58.9% OH / +4.4 pp IIH). A 2-mana Flying Deathtouch body stabilizes the draw immediately, and Exhaust {4} ramps two lands tapped into 7 mana on T5—resolving even if killed in response."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "817464d8-1e2d-4e12-96f8-5c7ec9b3e681",
@@ -15828,9 +17844,18 @@
         "gns_wr": 55.2,
         "iwd": 5.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "The undisputed #1 uncommon in Aetherdrift (61.1% GIH / +5.9 pp IIH) and the biggest signpost flip from LR's C+/B-. Blows up any MV <=4 permanent on entry, leaves a 6/5 Menace Reach Vehicle, and cycles for {2} into Back on Track or Tune Up reanimation. Hard 1x U cap in Remaster."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "C+ / B-"
+      }
     },
     {
       "oracle_id": "29f1484c-91b6-436a-a6be-3ab8b58c0fc1",
@@ -15897,9 +17922,18 @@
         "gns_wr": 55.1,
         "iwd": 4.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite GW Mounts lord (59.7% GIH / 59.5% OH / +4.6 pp IIH). A 3-mana 3/4 that untaps your entire team on end step eliminates Saddle/Crew crackback vulnerability—and positive rules edge: it untaps creatures locked down by Flood the Engine!"
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B"
+      }
     },
     {
       "oracle_id": "5c0cbc44-6c31-44fe-a3da-a97a37a01726",
@@ -15968,9 +18002,18 @@
         "gns_wr": 52.8,
         "iwd": 3.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core WU Affinity draw-3 + gain-3 (56.2% GIH / +3.4 pp IIH). Clunky at 6–7 mana, but Voyager Quickwelder double-counts to discount it to 3–4 mana while the 3 life offsets taking a turn off to reload."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B (BA)",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "343833c1-19fd-4e8f-b82e-0f20903caaff",
@@ -16045,9 +18088,18 @@
         "gns_wr": 51.7,
         "iwd": 3.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Solid UB artifact midrange rare (55.5% GIH / +3.8 pp IIH) giving all your artifacts Ward—Pay 2 life. Rules checks: Exhaust needs actual artifact CARDS in graveyard (tokens vanish) and spares your artifact creatures."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "B+"
+      }
     },
     {
       "oracle_id": "fb82cd81-0e71-43ab-88f9-b1fa158f5138",
@@ -16129,9 +18181,18 @@
         "gns_wr": 52.5,
         "iwd": 4.6
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pushed WB 2-drop Speed rare (57.1% GIH / +4.6 pp IIH) that makes opposing removal miserable and churns out 2/2 Zombies at Max Speed. Rules reminder: triggers ONLY on nontoken creature deaths."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "A-"
+      }
     },
     {
       "oracle_id": "062c8e40-dea7-4df7-bcaa-f1d696fe61c3",
@@ -16197,9 +18258,18 @@
         "gns_wr": 51.8,
         "iwd": -0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "3-mana 2/1 Flying artifact filler (50.9% GIH / -0.9 pp IIH) that doubles as sorcery-speed artifact/Vehicle hate. Keep strictly as a Bo3 sideboard / Sealed tool."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+ (SB C)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "483c747a-b602-4747-95bc-72c2c17ed509",
@@ -16265,9 +18335,18 @@
         "gns_wr": 52.1,
         "iwd": 8.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier colorless mythic (60.9% GIH / 61.7% OH / +8.9 pp IIH). Cannot be attacked while attached, ramps mana or draws 2 immediately on equip, and goes into literally every deck without hurting color signals too severely as a 1x Mythic."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "A-",
+        "lr_grade": "B+ / A-"
+      }
     },
     {
       "oracle_id": "b46bac37-5b45-4be5-93d0-76e48dbd9f74",
@@ -16338,9 +18417,18 @@
         "gns_wr": 53.1,
         "iwd": 0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Replacement-level 3-mana 2/2 artifact creature (53.5% GIH / +0.4 pp IIH) with a slow late-game Exhaust loot/grow sink. Fine 23rd card in Esper; easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D-"
+      }
     },
     {
       "oracle_id": "98005890-d566-4a27-906f-625513171e85",
@@ -16401,9 +18489,18 @@
         "gns_wr": 52.8,
         "iwd": 0.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Hyper-narrow UB-only artifact (+0.5 pp UB, -10 pp BR!). Positive rules edge: {2}, tap Vehicle animation works at instant speed for surprise blocks (Saddle mode is sorcery-only). Easy cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+ (UB C)",
+        "lr_grade": "F (BA D)"
+      }
     },
     {
       "oracle_id": "caa69b51-1efd-4d0e-803b-914a83ccb836",
@@ -16463,9 +18560,18 @@
         "gns_wr": 51.5,
         "iwd": 0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Underperforming 3-mana Crew 3 Vehicle rare (51.7% GIH). Choosing a creature type rarely matters outside narrow Pilot/Pirate builds and Crew 3 fails Marshall's Vehicle test."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "0405e0a9-6d02-4691-bdb8-59c72b824dab",
@@ -16528,9 +18634,18 @@
         "gns_wr": 53.7,
         "iwd": 2.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clean, flexible colorless rare (56.6% GIH / +2.9 pp IIH) that slots into any curve slot, feeds Esper artifacts and GW +1/+1 counters, and refills your hand when it trades off."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B",
+        "lr_grade": "C / C+"
+      }
     },
     {
       "oracle_id": "60f20f32-b6db-4ee7-a0aa-535647e6fcd5",
@@ -16599,9 +18714,18 @@
         "gns_wr": 54.4,
         "iwd": 4.5
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "One of the biggest post-format flips from LR's D (58.8% GIH / +4.5 pp IIH; +4.3 WU, +3.2 GW, +2.3 UB) and a Sealed staple. Fixes splashes immediately as an artifact, fuels Esper Affinity/Pactdoll, and turns into a 6/5 Crew 5 finisher late."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "B+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "e69e8de4-b521-4888-8074-17f1efe2f345",
@@ -16672,9 +18796,18 @@
         "gns_wr": 49.6,
         "iwd": 1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Narrow UR Discard build-around rare (51.5% GIH / +1.9 pp IIH / 48.0% OH): slow on turn 3, but generates relentless card draw, Treasures, and 3-life drains once UR's looting/cycling engine is humming."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C+ (F off-plan)",
+        "lr_grade": "BA B / B+"
+      }
     },
     {
       "oracle_id": "49bfecc3-6258-454e-a8fd-fc49098a0898",
@@ -16740,9 +18873,18 @@
         "gns_wr": 55.0,
         "iwd": -0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Sneaky activated-ability mana engine (54.1% GIH): 0/4 Defender halts early Speed ticks while funding Exhaust AND Cycling from hand, plus copies Exhaust activations late in Temur/Izzet."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "D (BA C-)"
+      }
     },
     {
       "oracle_id": "54c2b3b3-e247-4146-8045-d49480b795f2",
@@ -16805,9 +18947,18 @@
         "gns_wr": 49.6,
         "iwd": -1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Unplayable 4-mana Speed draw artifact (48.5% GIH / 7.3% GP) that surrenders the board on turn 4. Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "307be184-176a-40a8-944c-48aa00cfdd29",
@@ -16870,9 +19021,18 @@
         "gns_wr": null,
         "iwd": null
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Pure Constructed/Commander combo mythic (0.3% GP). Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "0394846e-bc27-4d67-988e-b08a389690de",
@@ -16932,9 +19092,18 @@
         "gns_wr": 52.2,
         "iwd": -2.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Confirmed F (49.8% GIH / -2.4 pp IIH). Crew 2 / Equip {4} on a 2/2 Double Strike Equipment Vehicle is fatally clunky—LR 794's textbook example of un-tunable Double Strike knobs. Hard Cut (0x)."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "F",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "7f113875-a411-463b-8b4d-91d1dee95c2a",
@@ -16994,9 +19163,18 @@
         "gns_wr": 54.0,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Clunky 7-mana total removal (53.9% GIH) that only earns a slot as desperate 1-MV artifact count in Esper decks or as a colorless answer to bombs in Sealed. Trim in Remaster, cut in Twobert."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D / F"
+      }
     },
     {
       "oracle_id": "09726c3d-f700-4bf4-a9e7-326fe41b0a4a",
@@ -17060,9 +19238,18 @@
         "gns_wr": 50.4,
         "iwd": -0.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Stat-only 5-mana Crew 2 Flyer (50.4% GIH / 47.4% OH) that fails the 'Spell-First' Vehicle rule. Only ever shows up as a backup reanimate target in Push the Limit decks; hard cut."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D-",
+        "lr_grade": "D / D-"
+      }
     },
     {
       "oracle_id": "d608a3fa-faee-44a4-9ab6-be701d3b7a49",
@@ -17129,9 +19316,18 @@
         "gns_wr": 53.1,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Rough Drafts Ep. 1's signature 3-axis non-Green control & Sealed glue (54.2% GIH / +1.1 pp IIH): adds artifact count, starts Speed, fixes splashes, and rummages flood at Max Speed. Cast T3 with a 1-drop (Bounce Off, Grim Bauble, Road Rage); cut in Green."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C+ (Control B-)",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "952083c5-9ffa-4cd9-915f-b7de7f3e5326",
@@ -17203,9 +19399,18 @@
         "gns_wr": 53.8,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's F -> verified Multi-Shadow Protected Gem (+1.4 pp WU, +1.0 pp UB): on the draw it spawns a Treasure for 2 artifact ETBs off a single 2-MV card, turbocharging Pactdoll Terror and Affinity."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "BA C+ (D off-plan)",
+        "lr_grade": "F"
+      }
     },
     {
       "oracle_id": "791b8ac8-8db8-44b4-8c85-fcc9017c17ef",
@@ -17268,9 +19473,18 @@
         "gns_wr": 53.7,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Colorless 2-mana 2/1 Speed starter (53.0% GIH) that helps Speed-starved WB/BR decks hit critical mass and fuels Esper artifact count, though fragile in combat."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "89c89499-23a8-412d-9406-1a7ffc88c64d",
@@ -17336,9 +19550,18 @@
         "gns_wr": 52.5,
         "iwd": 0.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Playable 4-mana 3/4 artifact filler (52.6% GIH) that crews nearly everything, cycles for {2} to smooth hands, and incidentally exiles BG reanimation targets."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D-"
+      }
     },
     {
       "oracle_id": "fe174586-d36b-40f6-babd-1f98e76eec22",
@@ -17399,9 +19622,18 @@
         "gns_wr": 54.4,
         "iwd": -2.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's BA C+ (52.1% GIH / -2.3 pp IIH). Granting Haste at Max Speed is cute, but Marshall & LSV noted they rarely found room for a colorless land in 2-color Limited decks."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "D+ (BA C)",
+        "lr_grade": "BA C+"
+      }
     },
     {
       "oracle_id": "e2c35551-1ba5-4424-baf9-821b49bbcc8c",
@@ -17467,9 +19699,18 @@
         "gns_wr": 53.5,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Struck LR's BA C+ (52.8% GIH / -0.7 pp IIH). Colorless lands inflict a brutal Karsten pip tax in 2-color paper Bo3 decks—only playable in dedicated low-pip Speed shells or UR discard."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Struck]",
+      "grades": {
+        "my_grade": "D+ (BA C)",
+        "lr_grade": "BA C+"
+      }
     },
     {
       "oracle_id": "2b8144a0-08d2-4c28-9fd7-5d90f90105e4",
@@ -17530,9 +19771,18 @@
         "gns_wr": 53.7,
         "iwd": 1.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Zero-downside untapped WB/Esper Verge rare (54.8% GIH / +1.1 pp IIH) fixing DFT's #1 late-format guild."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "64e29bfc-9313-4e8c-808c-bc27f6b018a6",
@@ -17595,9 +19845,18 @@
         "gns_wr": 54.1,
         "iwd": -0.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core BR/Mardu Gainland (54.1% GIH / 56.2% OH) helping BR hit Karsten's 1BB Spin Out pips without sacrificing Red."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "45429b2c-be3b-4b2e-9bab-a059ccbda8cd",
@@ -17660,9 +19919,18 @@
         "gns_wr": 55.6,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core GW/Abzan Gainland (54.9% GIH / 57.0% OH) smoothing GW Mounts and Tune Up/Broodwagon splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "c5a39f76-dd1b-442c-9f52-08561ecb91ad",
@@ -17732,9 +20000,18 @@
         "gns_wr": 55.7,
         "iwd": -2.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "53.5% GIH (-2.2 pp IIH) White Roads land—entering tapped early hurts White aggro/GW curves too often for a late 1/1 Pilot."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C-",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "865a2194-fca0-446e-aae3-ca475cd66e00",
@@ -17797,9 +20074,18 @@
         "gns_wr": 53.7,
         "iwd": 1.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Elite Esper Gainland (55.5% GIH / +1.8 pp IIH) that enables UB/WU cross-splashes (Voyage Home in UB, Haunt the Network in WU) while padding life totals."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "d4e4c8a5-e97b-4295-a403-d17834f73502",
@@ -17869,9 +20155,18 @@
         "gns_wr": 55.7,
         "iwd": -0.8
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "55.0% GIH (-0.8 pp IIH) Black Roads land—solid flood insurance and Pothole Mole loop piece in BG, though enters tapped too often on turn 1."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "6de714e1-446d-4fb9-9e3d-bcd3ec6af9ca",
@@ -17934,9 +20229,18 @@
         "gns_wr": 55.9,
         "iwd": -0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core BG/Sultai/Abzan Gainland (55.5% GIH / 57.3% OH) smoothing heavy BBGG pips like Thundering Broodwagon and stabilizing early turns."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "b5fa5651-d714-44d6-867b-be0e3224b7ed",
@@ -18000,9 +20304,18 @@
         "gns_wr": 52.9,
         "iwd": -1.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Colorless mana-tax trap rare (51.2% GIH / -1.7 pp IIH). Waiting until Max Speed for a Sol Land arrives far too late to justify wrecking your early colored mana."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "D",
+        "lr_grade": "D+"
+      }
     },
     {
       "oracle_id": "4cdb9f80-d08f-4986-99c8-573166d66082",
@@ -18065,9 +20378,18 @@
         "gns_wr": 55.6,
         "iwd": -0.2
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Premier 5-color fixing common (55.4% GIH / 95.0% GP) that fixes any splash on turn 1 AND cycles late when you flood (triggering UR discard payoffs too). Backbone of the 4th Special-Slot Fixing Pile."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C"
+      }
     },
     {
       "oracle_id": "32438050-5ae7-4c19-bcaf-5a07a673e0e0",
@@ -18137,9 +20459,18 @@
         "gns_wr": 54.4,
         "iwd": 0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Best of the 5 Roads lands (55.1% GIH / +0.7 pp IIH): Blue control decks love turning flood into a 1/1 Pilot token late, and it enters untapped if you control a Mount or Vehicle."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
@@ -18200,9 +20531,18 @@
         "gns_wr": 53.4,
         "iwd": 1.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Zero-downside untapped UR/Temur Verge rare (54.7% GIH / +1.3 pp IIH) fixing Izzet tempo curves without tapland friction."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "a659c29f-aaca-44c5-8426-cdafcb195f86",
@@ -18272,9 +20612,18 @@
         "gns_wr": 54.5,
         "iwd": -2.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Worst Roads land (52.4% GIH / -2.1 pp IIH): Red decks cannot afford a monocolor tapland on early turns just to cash in for a 1/1 Pilot late."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "D+",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "6c922206-6e68-4dcd-9559-88da1074f2c4",
@@ -18337,9 +20686,18 @@
         "gns_wr": 55.3,
         "iwd": -0.7
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core RG/Temur Gainland (54.6% GIH / 56.8% OH) fixing Exhaust stompy and Temur splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "d37f858e-03c8-4594-9b92-cd03699a1591",
@@ -18402,9 +20760,18 @@
         "gns_wr": 54.2,
         "iwd": 1.0
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Core WB/Esper Gainland (55.2% GIH / +1.0 pp IIH) that fixes WB Orzhov's late-format #1 deck and supports Esper splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "a202276b-1f1b-4277-95ee-26877a204f5e",
@@ -18465,9 +20832,18 @@
         "gns_wr": 53.1,
         "iwd": -0.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Zero-downside untapped RW/Naya Verge rare (52.7% GIH / 54.6% OH), dragged down only by retail RW—premium aggro mana once RW is repaired."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "2f4ad084-2062-44c0-9975-15f100204531",
@@ -18530,9 +20906,18 @@
         "gns_wr": 53.6,
         "iwd": 1.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "High-IIH UR/Temur Gainland (55.0% GIH / +1.4 pp IIH) supporting Broadside Barrage, Captain Howler, and UR/Grixis splashes."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "ec96cde2-f1e6-495c-94e2-3e8ae79e556c",
@@ -18595,9 +20980,18 @@
         "gns_wr": 55.3,
         "iwd": 0.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "#1 Gainland (56.2% GIH / 57.7% OH / +0.9 pp IIH). Fixes DFT's premier GU/Temur/Sultai splashes while its +1 life subtly extends DFT's marathon games."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
@@ -18660,9 +21054,18 @@
         "gns_wr": 53.4,
         "iwd": 1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Highest IIH Gainland (+1.9 pp IIH / 55.3% GIH). Anchors WU Artifacts and unlocks UB's high-win-rate Voyage Home splash."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
@@ -18723,9 +21126,18 @@
         "gns_wr": 55.0,
         "iwd": 0.4
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Zero-downside untapped BG/Abzan/Sultai Verge rare (55.4% GIH / +0.4 pp IIH) smoothing heavy Black/Green double pips."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "36fbc8ba-bb4c-4e5e-9031-78c36e376851",
@@ -18795,9 +21207,18 @@
         "gns_wr": 56.7,
         "iwd": -1.3
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "55.4% GIH (-1.3 pp IIH) Green Roads land—creates a sneaky value loop with Pothole Mole returning sacrificed Roads lands to hand for repeatable 1/1 Pilots."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Context-Dependent]",
+      "grades": {
+        "my_grade": "C",
+        "lr_grade": "D"
+      }
     },
     {
       "oracle_id": "c52eaa87-9251-4a47-83fd-04e582ade612",
@@ -18858,9 +21279,18 @@
         "gns_wr": 53.9,
         "iwd": 1.9
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Zero-downside untapped GU/Temur Verge rare (55.8% GIH / +1.9 pp IIH). Vintage-Cube-playable mana base upgrade that also shines in paper Bo3."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "B-",
+        "lr_grade": "C+"
+      }
     },
     {
       "oracle_id": "b0af0c54-2a59-4075-8543-d41ff20c4c87",
@@ -18923,9 +21353,18 @@
         "gns_wr": 52.8,
         "iwd": -0.1
       },
-      "layer2_notes": [],
+      "layer2_notes": [
+        {
+          "source_id": "dft_post_format_v3_2",
+          "note": "Lowest-GIH Gainland (52.6% GIH) solely due to retail RW's weakness; essential 4th-slot fixing staple once RW is repaired."
+        }
+      ],
       "interactions": [],
-      "layer3_verdict": "[Pending Data Audit]"
+      "layer3_verdict": "[Verified]",
+      "grades": {
+        "my_grade": "C+",
+        "lr_grade": "C+"
+      }
     }
   ],
   "telemetry_merged_at": "2027-01-02T10:25:39.731800+00:00",

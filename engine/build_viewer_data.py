@@ -70,6 +70,7 @@ def compile_set_bundle(cards_json: Path, out_file: Path) -> dict[str, Any]:
                 "image_uri": c.get("image_uri"),
                 "scryfall_uri": c.get("scryfall_uri", ""),
                 "telemetry": c.get("telemetry"),
+                "grades": c.get("grades"),
                 "layer2_notes": c.get("layer2_notes", []),
                 "layer3_verdict": c.get("layer3_verdict", "[Pending Data Audit]"),
             }
