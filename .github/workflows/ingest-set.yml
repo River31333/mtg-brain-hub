@@ -1,0 +1,59 @@
+name: Ingest MTG Set & Build Viewer Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      set_code:
+        description: "3-letter MTG set code (e.g., dft, bro, tmt)"
+        required: true
+        default: "dft"
+      branch:
+        description: "Target branch to commit updated set & viewer JSON to"
+        required: true
+        default: "feat/phase1-dft-slice"
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.branch }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ingest Layer 1 Scryfall facts, rulings, tokens, and otags
+        run: python3 engine/ingest_set.py --set "${{ github.event.inputs.set_code }}"
+
+      - name: Merge 17Lands summary telemetry (if present)
+        run: |
+          if [ -f "sets/${{ github.event.inputs.set_code }}/17lands_summary.csv" ]; then
+            python3 engine/merge_telemetry.py --set "${{ github.event.inputs.set_code }}"
+          else
+            echo "No 17lands_summary.csv found for ${{ github.event.inputs.set_code }}, skipping telemetry merge."
+          fi
+
+      - name: Compile mobile viewer bundles & manifest
+        run: python3 engine/build_viewer_data.py
+
+      - name: Validate dataset
+        run: python3 engine/validate_set.py --set "${{ github.event.inputs.set_code }}"
+
+      - name: Commit and push updated dataset
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sets/ docs/data/ docs/manifest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "data(${{ github.event.inputs.set_code }}): ingest Scryfall Layer 1, merge 17Lands, rebuild viewer"
+            git push origin "HEAD:${{ github.event.inputs.branch }}"
+          fi

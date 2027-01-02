@@ -1,1 +1,876 @@
-<h1>MTG Brain Hub — Live!</h1> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0e14" />
+  <title>MTG Brain Hub — Mobile Viewer</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #141923;
+      --surface-2: #1b2230;
+      --border: #263145;
+      --text: #eef2f7;
+      --muted: #93a1b7;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.16);
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --purple: #c084fc;
+      --dock-h: 64px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-size: 15px;
+      line-height: 1.4;
+      overscroll-behavior-y: none;
+    }
+    /* Sticky Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px 10px;
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.2px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge-count {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .set-select {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      max-width: 170px;
+    }
+    .search-row {
+      display: flex;
+      gap: 8px;
+    }
+    .search-input {
+      flex: 1;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .sort-select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0 8px;
+      font-size: 13px;
+    }
+
+    /* Main Content */
+    .main {
+      padding: 12px 12px calc(var(--dock-h) + 24px + env(safe-area-inset-bottom));
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Quick Color Strip */
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .chip {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Card List */
+    .card-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .card-item:active { border-color: var(--accent); }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .card-name {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .card-mana {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .card-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+      gap: 8px;
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .pill.wr-hi { color: var(--green); border-color: rgba(52, 211, 153, 0.35); }
+    .pill.wr-mid { color: var(--amber); border-color: rgba(251, 191, 36, 0.35); }
+    .pill.wr-lo { color: var(--red); border-color: rgba(248, 113, 113, 0.35); }
+    .pill.rarity-m { color: #fb923c; }
+    .pill.rarity-r { color: #facc15; }
+    .pill.rarity-u { color: #94a3b8; }
+    .pill.rarity-c { color: #cbd5e1; }
+    .pill.tag { color: var(--purple); border-color: rgba(192, 132, 252, 0.3); }
+
+    /* Filter Panel */
+    .filter-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .filter-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .filter-select {
+      width: 100%;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 14px;
+    }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .btn {
+      flex: 1;
+      padding: 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #07101d;
+      border-color: var(--accent);
+    }
+
+    /* Stats & Audit */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .stat-val { font-size: 22px; font-weight: 800; color: var(--text); }
+    .stat-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    .bar-lbl { width: 42px; color: var(--muted); font-weight: 600; }
+    .bar-track {
+      flex: 1;
+      height: 12px;
+      background: var(--surface-2);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .bar-fill { height: 100%; background: var(--accent); border-radius: 6px; }
+    .bar-num { width: 32px; text-align: right; color: var(--text); font-weight: 600; }
+
+    /* Bottom Dock */
+    .dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      height: calc(var(--dock-h) + env(safe-area-inset-bottom));
+      padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(11, 14, 20, 0.96);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .dock-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .dock-btn.active { color: var(--accent); }
+    .dock-icon { font-size: 18px; line-height: 1; }
+
+    /* Modal Sheet */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      width: 100%;
+      max-width: 720px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-radius: 18px 18px 0 0;
+      padding: 16px 16px calc(24px + env(safe-area-inset-bottom));
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .modal-close {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .card-img {
+      width: 100%;
+      max-width: 280px;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto 12px;
+    }
+    .oracle-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      white-space: pre-wrap;
+      font-size: 14px;
+      margin: 10px 0;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-top">
+      <div class="brand">
+        <span>MTG Brain Hub</span>
+        <span class="badge-count" id="countBadge">0</span>
+      </div>
+      <select class="set-select" id="setSelect" aria-label="Select Set"></select>
+    </div>
+    <div class="search-row">
+      <input class="search-input" id="searchInput" type="search" placeholder="Search name, text, type, otag..." />
+      <select class="sort-select" id="sortSelect" aria-label="Sort Cards">
+        <option value="cn"># Set</option>
+        <option value="gih_desc">GIH WR</option>
+        <option value="alsa_asc">ALSA</option>
+        <option value="cmc_asc">MV</option>
+        <option value="name_asc">A–Z</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Cards View -->
+    <section class="view active" id="view-cards">
+      <div class="chip-row" id="quickColorChips"></div>
+      <div id="cardList"></div>
+    </section>
+
+    <!-- Filters View -->
+    <section class="view" id="view-filters">
+      <div class="filter-group">
+        <div class="filter-label"><span>Color Bucket</span></div>
+        <div class="chip-row" id="filterColorChips"></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label"><span>Mana Value</span></div>
+        <div class="chip-row" id="filterMvChips"></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label"><span>Rarity</span></div>
+        <div class="chip-row" id="filterRarityChips"></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">
+          <span>Creature Type</span>
+          <span style="font-weight:500;text-transform:none;">Actual vs. Token</span>
+        </div>
+        <div class="chip-row" id="creatureModeChips"></div>
+        <select class="filter-select" id="creatureTypeSelect">
+          <option value="">All Creature Types</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label"><span>Keywords / Evasion</span></div>
+        <select class="filter-select" id="keywordSelect">
+          <option value="">All Keywords</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label"><span>Formats &amp; Traits</span></div>
+        <div class="chip-row" id="traitChips"></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn" id="resetFiltersBtn">Reset All</button>
+        <button class="btn btn-primary" id="applyFiltersBtn">Show Cards</button>
+      </div>
+    </section>
+
+    <!-- Stats View -->
+    <section class="view" id="view-stats">
+      <div class="stat-grid" id="statsSummary"></div>
+      <div class="filter-group">
+        <div class="filter-label"><span>Mana Curve (Filtered Pool)</span></div>
+        <div id="curveChart"></div>
+      </div>
+      <div class="filter-group">
+        <div class="filter-label"><span>Top GIH WR (Filtered Pool)</span></div>
+        <div id="topGihList"></div>
+      </div>
+    </section>
+
+    <!-- Audit View -->
+    <section class="view" id="view-audit">
+      <div class="stat-grid" id="auditSummary"></div>
+      <div class="filter-group">
+        <div class="filter-label"><span>5-Signal &amp; Format Guardrails</span></div>
+        <div id="auditDetails" style="font-size:13px;color:var(--muted);"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="dock" aria-label="Primary Navigation">
+    <button class="dock-btn active" data-tab="cards"><span class="dock-icon">🃏</span><span>Cards</span></button>
+    <button class="dock-btn" data-tab="filters"><span class="dock-icon">🎛️</span><span>Filters</span></button>
+    <button class="dock-btn" data-tab="stats"><span class="dock-icon">📊</span><span>Stats</span></button>
+    <button class="dock-btn" data-tab="audit"><span class="dock-icon">🛡️</span><span>Audit</span></button>
+  </nav>
+
+  <div class="modal-backdrop" id="cardModal">
+    <div class="modal-sheet" id="modalContent"></div>
+  </div>
+
+  <script>
+    const COLOR_BUCKETS = ["W", "U", "B", "R", "G", "Multi", "Colorless", "Land"];
+    const MV_BUCKETS = ["0-1", "2", "3", "4", "5", "6+"];
+    const RARITIES = [
+      { id: "common", label: "Common" },
+      { id: "uncommon", label: "Uncommon" },
+      { id: "rare", label: "Rare" },
+      { id: "mythic", label: "Mythic" },
+    ];
+    const TRAITS = [
+      { id: "legendary", label: "Legendary" },
+      { id: "pauper", label: "Pauper Legal" },
+      { id: "artisan", label: "Artisan (C/U)" },
+      { id: "battle_box", label: "Battle Box OK" },
+      { id: "evasion", label: "Evasion / OTD" },
+      { id: "vehicle", label: "Vehicle" },
+      { id: "mount", label: "Mount" },
+    ];
+    const EVASION_KEYWORDS = new Set([
+      "Flying", "Menace", "Trample", "Haste", "First strike", "Double strike",
+      "Deathtouch", "Lifelink", "Reach", "Flash", "Vigilance"
+    ]);
+
+    const state = {
+      manifest: null,
+      bundle: null,
+      cards: [],
+      filtered: [],
+      search: "",
+      sort: "cn",
+      colors: new Set(),
+      mvs: new Set(),
+      rarities: new Set(),
+      traits: new Set(),
+      creatureType: "",
+      creatureMode: "either", // actual | token | either
+      keyword: "",
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    async function init() {
+      setupNavigation();
+      setupControls();
+      try {
+        const res = await fetch("manifest.json?t=" + Date.now());
+        if (!res.ok) throw new Error("manifest.json not found yet");
+        state.manifest = await res.json();
+        populateSetSelector();
+        if (state.manifest.sets && state.manifest.sets.length > 0) {
+          await loadSet(state.manifest.sets[0].data_path);
+        } else {
+          $("cardList").innerHTML = `<div class="empty-state">No compiled sets in manifest.json yet.<br/>Run <code>engine/ingest_set.py</code> &amp; <code>engine/build_viewer_data.py</code>.</div>`;
+        }
+      } catch (err) {
+        $("cardList").innerHTML = `<div class="empty-state">Waiting for set data (${err.message}).</div>`;
+      }
+    }
+
+    function populateSetSelector() {
+      const sel = $("setSelect");
+      sel.innerHTML = "";
+      for (const s of state.manifest.sets || []) {
+        const opt = document.createElement("option");
+        opt.value = s.data_path;
+        opt.textContent = `${s.set_code.toUpperCase()} — ${s.set_name}`;
+        sel.appendChild(opt);
+      }
+    }
+
+    async function loadSet(dataPath) {
+      $("cardList").innerHTML = `<div class="empty-state">Loading set bundle...</div>`;
+      const res = await fetch(dataPath + "?t=" + Date.now());
+      state.bundle = await res.json();
+      state.cards = state.bundle.cards || [];
+      populateFacets();
+      applyFilters();
+    }
+
+    function populateFacets() {
+      const ctSel = $("creatureTypeSelect");
+      const allTypes = Array.from(new Set([
+        ...(state.bundle.facets?.creature_types || []),
+        ...(state.bundle.facets?.token_creature_types || []),
+      ])).sort();
+      ctSel.innerHTML = `<option value="">All Creature Types (${allTypes.length})</option>` +
+        allTypes.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("");
+
+      const kwSel = $("keywordSelect");
+      const kws = state.bundle.facets?.keywords || [];
+      kwSel.innerHTML = `<option value="">All Keywords (${kws.length})</option>` +
+        kws.map((k) => `<option value="${escapeHtml(k)}">${escapeHtml(k)}</option>`).join("");
+    }
+
+    function setupNavigation() {
+      document.querySelectorAll(".dock-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll(".dock-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+      document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + tab));
+      if (tab === "stats") renderStats();
+      if (tab === "audit") renderAudit();
+    }
+
+    function setupControls() {
+      $("setSelect").addEventListener("change", (e) => loadSet(e.target.value));
+      $("searchInput").addEventListener("input", (e) => { state.search = e.target.value.trim().toLowerCase(); applyFilters(); });
+      $("sortSelect").addEventListener("change", (e) => { state.sort = e.target.value; applyFilters(); });
+      $("creatureTypeSelect").addEventListener("change", (e) => { state.creatureType = e.target.value; applyFilters(); });
+      $("keywordSelect").addEventListener("change", (e) => { state.keyword = e.target.value; applyFilters(); });
+
+      $("resetFiltersBtn").addEventListener("click", () => {
+        state.colors.clear(); state.mvs.clear(); state.rarities.clear(); state.traits.clear();
+        state.creatureType = ""; state.creatureMode = "either"; state.keyword = ""; state.search = "";
+        $("searchInput").value = ""; $("creatureTypeSelect").value = ""; $("keywordSelect").value = "";
+        renderFilterChips();
+        applyFilters();
+      });
+      $("applyFiltersBtn").addEventListener("click", () => switchTab("cards"));
+
+      $("cardModal").addEventListener("click", (e) => {
+        if (e.target.id === "cardModal") $("cardModal").classList.remove("open");
+      });
+
+      renderFilterChips();
+    }
+
+    function renderFilterChips() {
+      const renderSetChips = (containerId, items, targetSet, labelFn = (x) => x, idFn = (x) => x) => {
+        const el = $(containerId);
+        el.innerHTML = "";
+        for (const item of items) {
+          const id = idFn(item);
+          const chip = document.createElement("button");
+          chip.type = "button";
+          chip.className = "chip" + (targetSet.has(id) ? " active" : "");
+          chip.textContent = labelFn(item);
+          chip.addEventListener("click", () => {
+            if (targetSet.has(id)) targetSet.delete(id); else targetSet.add(id);
+            renderFilterChips();
+            applyFilters();
+          });
+          el.appendChild(chip);
+        }
+      };
+
+      renderSetChips("quickColorChips", COLOR_BUCKETS, state.colors);
+      renderSetChips("filterColorChips", COLOR_BUCKETS, state.colors);
+      renderSetChips("filterMvChips", MV_BUCKETS, state.mvs);
+      renderSetChips("filterRarityChips", RARITIES, state.rarities, (r) => r.label, (r) => r.id);
+      renderSetChips("traitChips", TRAITS, state.traits, (t) => t.label, (t) => t.id);
+
+      const modeEl = $("creatureModeChips");
+      modeEl.innerHTML = "";
+      for (const m of [
+        { id: "either", label: "Actual or Token" },
+        { id: "actual", label: "Actual Typed Only" },
+        { id: "token", label: "Token Generators Only" },
+      ]) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "chip" + (state.creatureMode === m.id ? " active" : "");
+        chip.textContent = m.label;
+        chip.addEventListener("click", () => {
+          state.creatureMode = m.id;
+          renderFilterChips();
+          applyFilters();
+        });
+        modeEl.appendChild(chip);
+      }
+    }
+
+    function matchesMv(cmc) {
+      if (state.mvs.size === 0) return true;
+      const v = Number(cmc || 0);
+      if (v <= 1 && state.mvs.has("0-1")) return true;
+      if (v === 2 && state.mvs.has("2")) return true;
+      if (v === 3 && state.mvs.has("3")) return true;
+      if (v === 4 && state.mvs.has("4")) return true;
+      if (v === 5 && state.mvs.has("5")) return true;
+      if (v >= 6 && state.mvs.has("6+")) return true;
+      return false;
+    }
+
+    function applyFilters() {
+      const q = state.search;
+      state.filtered = state.cards.filter((c) => {
+        if (state.colors.size > 0 && !state.colors.has(c.color_bucket)) return false;
+        if (!matchesMv(c.cmc)) return false;
+        if (state.rarities.size > 0 && !state.rarities.has(c.rarity)) return false;
+
+        if (state.creatureType) {
+          const hasActual = (c.creature_types || []).includes(state.creatureType);
+          const hasToken = (c.token_creature_types || []).includes(state.creatureType);
+          if (state.creatureMode === "actual" && !hasActual) return false;
+          if (state.creatureMode === "token" && !hasToken) return false;
+          if (state.creatureMode === "either" && !hasActual && !hasToken) return false;
+        }
+
+        if (state.keyword && !(c.keywords || []).includes(state.keyword)) return false;
+
+        if (state.traits.has("legendary") && !c.is_legendary) return false;
+        if (state.traits.has("pauper") && !c.pauper_legal) return false;
+        if (state.traits.has("artisan") && !c.artisan_legal) return false;
+        if (state.traits.has("battle_box") && !c.battle_box_eligible) return false;
+        if (state.traits.has("vehicle") && !c.is_vehicle) return false;
+        if (state.traits.has("mount") && !c.is_mount) return false;
+        if (state.traits.has("evasion") && !(c.keywords || []).some((k) => EVASION_KEYWORDS.has(k))) return false;
+
+        if (q) {
+          const hay = `${c.name} ${c.type_line} ${c.oracle_text} ${(c.otags || []).join(" ")} ${(c.keywords || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      sortFiltered();
+      $("countBadge").textContent = `${state.filtered.length}/${state.cards.length}`;
+      renderCards();
+    }
+
+    function sortFiltered() {
+      const s = state.sort;
+      state.filtered.sort((a, b) => {
+        if (s === "gih_desc") return (b.telemetry?.gih_wr ?? -1) - (a.telemetry?.gih_wr ?? -1);
+        if (s === "alsa_asc") return (a.telemetry?.alsa ?? 99) - (b.telemetry?.alsa ?? 99);
+        if (s === "cmc_asc") return (a.cmc - b.cmc) || a.name.localeCompare(b.name);
+        if (s === "name_asc") return a.name.localeCompare(b.name);
+        return (parseInt(a.collector_number, 10) || 0) - (parseInt(b.collector_number, 10) || 0);
+      });
+    }
+
+    function wrClass(wr) {
+      if (wr == null) return "";
+      if (wr >= 58) return "wr-hi";
+      if (wr >= 54) return "wr-mid";
+      return "wr-lo";
+    }
+
+    function renderCards() {
+      const list = $("cardList");
+      if (state.filtered.length === 0) {
+        list.innerHTML = `<div class="empty-state">No cards match your current filters.</div>`;
+        return;
+      }
+      list.innerHTML = state.filtered.map((c, idx) => {
+        const gih = c.telemetry?.gih_wr;
+        const alsa = c.telemetry?.alsa;
+        const pt = c.power != null ? `${c.power}/${c.toughness}` : (c.loyalty ? `L:${c.loyalty}` : "");
+        const rChar = (c.rarity || "c")[0];
+        return `
+          <div class="card-item" data-idx="${idx}">
+            <div class="card-top">
+              <div class="card-name">${escapeHtml(c.name)}</div>
+              <div class="card-mana">${escapeHtml(c.mana_cost || (c.color_bucket === "Land" ? "Land" : ""))}</div>
+            </div>
+            <div class="card-sub">
+              <span>${escapeHtml(c.type_line)}</span>
+              <span>${escapeHtml(pt)}</span>
+            </div>
+            <div class="card-meta">
+              <span class="pill rarity-${rChar}">#${escapeHtml(c.collector_number)} ${rChar.toUpperCase()}</span>
+              ${gih != null ? `<span class="pill ${wrClass(gih)}">GIH ${gih.toFixed(1)}%</span>` : `<span class="pill">GIH —</span>`}
+              ${alsa != null ? `<span class="pill">ALSA ${alsa.toFixed(2)}</span>` : ""}
+              ${c.pauper_legal ? `<span class="pill">Pauper</span>` : ""}
+              ${c.battle_box_eligible ? `<span class="pill">BB</span>` : ""}
+              ${(c.otags || []).slice(0, 2).map((t) => `<span class="pill tag">${escapeHtml(t)}</span>`).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      list.querySelectorAll(".card-item").forEach((el) => {
+        el.addEventListener("click", () => openCardModal(state.filtered[Number(el.dataset.idx)]));
+      });
+    }
+
+    function openCardModal(c) {
+      const t = c.telemetry;
+      const modal = $("modalContent");
+      modal.innerHTML = `
+        <div class="modal-head">
+          <div>
+            <div style="font-size:18px;font-weight:800;">${escapeHtml(c.name)}</div>
+            <div style="font-size:13px;color:var(--muted);">${escapeHtml(c.type_line)} · ${escapeHtml(c.mana_cost || "MV " + c.cmc)}</div>
+          </div>
+          <button class="modal-close" id="closeModalBtn">✕</button>
+        </div>
+        ${c.image_uri ? `<img class="card-img" src="${escapeHtml(c.image_uri)}" alt="${escapeHtml(c.name)}" loading="lazy" />` : ""}
+        <div class="oracle-box">${escapeHtml(c.oracle_text || "(No oracle text)")}</div>
+        <div class="stat-grid">
+          <div class="stat-card"><div class="stat-val">${t?.gih_wr != null ? t.gih_wr.toFixed(1) + "%" : "—"}</div><div class="stat-lbl">17Lands GIH WR</div></div>
+          <div class="stat-card"><div class="stat-val">${t?.alsa != null ? t.alsa.toFixed(2) : "—"}</div><div class="stat-lbl">ALSA (ATA: ${t?.ata != null ? t.ata.toFixed(2) : "—"})</div></div>
+          <div class="stat-card"><div class="stat-val">${t?.oh_wr != null ? t.oh_wr.toFixed(1) + "%" : "—"}</div><div class="stat-lbl">Opening Hand WR</div></div>
+          <div class="stat-card"><div class="stat-val">${t?.iwd != null ? (t.iwd > 0 ? "+" : "") + t.iwd.toFixed(1) + "pp" : "—"}</div><div class="stat-lbl">IIH / IWD</div></div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-label"><span>Signals &amp; Format Eligibility</span></div>
+          <div class="card-meta">
+            <span class="pill">Bucket: ${escapeHtml(c.color_bucket)}</span>
+            <span class="pill">${c.pauper_legal ? "✓ Pauper Legal" : "✗ Not Pauper"}</span>
+            <span class="pill">${c.artisan_legal ? "✓ Artisan (C/U)" : "✗ Rare/Mythic"}</span>
+            <span class="pill">${c.battle_box_eligible ? "✓ Battle Box OK" : "✗ BB Cut: " + escapeHtml((c.battle_box_flags || []).join(", "))}</span>
+            <span class="pill">Audit: ${escapeHtml(c.layer3_verdict)}</span>
+          </div>
+          ${(c.otags || []).length ? `<div class="card-meta" style="margin-top:8px;">${c.otags.map((o) => `<span class="pill tag">otag:${escapeHtml(o)}</span>`).join("")}</div>` : ""}
+          ${(c.created_tokens || []).length ? `<div style="margin-top:8px;font-size:12px;color:var(--muted);"><strong>Created Tokens:</strong> ${c.created_tokens.map((tk) => escapeHtml(`${tk.name} (${tk.type_line})`)).join(", ")}</div>` : ""}
+        </div>
+        ${(c.rulings || []).length ? `
+          <div class="filter-group">
+            <div class="filter-label"><span>Scryfall Rulings (${c.rulings.length})</span></div>
+            ${c.rulings.map((r) => `<p style="font-size:12px;color:var(--muted);margin:6px 0;"><strong>${escapeHtml(r.published_at)}:</strong> ${escapeHtml(r.comment)}</p>`).join("")}
+          </div>` : ""}
+        <div style="font-size:11px;color:var(--muted);text-align:center;margin-top:8px;">
+          oracle_id: ${escapeHtml(c.oracle_id)} · <a href="${escapeHtml(c.scryfall_uri)}" target="_blank" rel="noopener" style="color:var(--accent);">Open on Scryfall ↗</a>
+        </div>
+      `;
+      $("closeModalBtn").addEventListener("click", () => $("cardModal").classList.remove("open"));
+      $("cardModal").classList.add("open");
+    }
+
+    function renderStats() {
+      const pool = state.filtered;
+      const withWr = pool.filter((c) => c.telemetry?.gih_wr != null);
+      const avgWr = withWr.length ? (withWr.reduce((s, c) => s + c.telemetry.gih_wr, 0) / withWr.length).toFixed(1) + "%" : "—";
+      const avgMv = pool.length ? (pool.reduce((s, c) => s + Number(c.cmc || 0), 0) / pool.length).toFixed(2) : "—";
+
+      $("statsSummary").innerHTML = `
+        <div class="stat-card"><div class="stat-val">${pool.length}</div><div class="stat-lbl">Filtered Cards</div></div>
+        <div class="stat-card"><div class="stat-val">${avgWr}</div><div class="stat-lbl">Avg GIH WR</div></div>
+        <div class="stat-card"><div class="stat-val">${avgMv}</div><div class="stat-lbl">Avg Mana Value</div></div>
+        <div class="stat-card"><div class="stat-val">${pool.filter((c) => c.pauper_legal).length}</div><div class="stat-lbl">Pauper Legal</div></div>
+      `;
+
+      const buckets = { "0-1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6+": 0 };
+      for (const c of pool) {
+        if (c.color_bucket === "Land") continue;
+        const v = Number(c.cmc || 0);
+        if (v <= 1) buckets["0-1"]++;
+        else if (v <= 5) buckets[String(v)]++;
+        else buckets["6+"]++;
+      }
+      const maxVal = Math.max(1, ...Object.values(buckets));
+      $("curveChart").innerHTML = Object.entries(buckets).map(([k, v]) => `
+        <div class="bar-row">
+          <div class="bar-lbl">MV ${k}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(v / maxVal) * 100}%"></div></div>
+          <div class="bar-num">${v}</div>
+        </div>
+      `).join("");
+
+      const top = [...withWr].sort((a, b) => b.telemetry.gih_wr - a.telemetry.gih_wr).slice(0, 8);
+      $("topGihList").innerHTML = top.map((c) => `
+        <div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:13px;">
+          <span>${escapeHtml(c.name)}</span>
+          <span class="${wrClass(c.telemetry.gih_wr)}" style="font-weight:700;">${c.telemetry.gih_wr.toFixed(1)}%</span>
+        </div>
+      `).join("") || `<div style="font-size:13px;color:var(--muted);">No 17Lands telemetry in current view.</div>`;
+    }
+
+    function renderAudit() {
+      const pool = state.filtered;
+      const bbOk = pool.filter((c) => c.battle_box_eligible).length;
+      const artisanOk = pool.filter((c) => c.artisan_legal).length;
+      const tokenGens = pool.filter((c) => (c.created_tokens || []).length > 0).length;
+      const legends = pool.filter((c) => c.is_legendary).length;
+
+      $("auditSummary").innerHTML = `
+        <div class="stat-card"><div class="stat-val">${bbOk}</div><div class="stat-lbl">Battle Box Eligible</div></div>
+        <div class="stat-card"><div class="stat-val">${artisanOk}</div><div class="stat-lbl">Artisan Legal (C/U)</div></div>
+        <div class="stat-card"><div class="stat-val">${tokenGens}</div><div class="stat-lbl">Token Generators</div></div>
+        <div class="stat-card"><div class="stat-val">${legends}</div><div class="stat-lbl">Legendary Cards</div></div>
+      `;
+
+      const vehicles = pool.filter((c) => c.is_vehicle).length;
+      const mounts = pool.filter((c) => c.is_mount).length;
+      const bbCuts = pool.length - bbOk;
+      $("auditDetails").innerHTML = `
+        <p>• <strong>Battle Box Hard-Cuts:</strong> ${bbCuts} cards flagged (lands, tutors, ramp, or land destruction).</p>
+        <p>• <strong>Vehicle / Mount Split:</strong> ${vehicles} Vehicles (watch Token-vs.-Card-Type nonbos when un-animated), ${mounts} Mounts.</p>
+        <p>• <strong>3-Layer Separation:</strong> All Layer 1 facts keyed on canonical Scryfall <code>oracle_id</code>; Layer 2 notes &amp; Layer 3 verdicts preserved non-destructively.</p>
+      `;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    init();
+  </script>
+</body>
+</html>
